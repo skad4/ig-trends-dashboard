@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23T18:32:05+00:00",
-  "week": "2026-W48",
+  "updated_at": "2026-11-30T19:33:22+00:00",
+  "week": "2026-W49",
   "source_status": {
     "CreatorDB": "updated",
     "SocialPilot": "updated",
@@ -13,7 +13,7 @@
     "source": "CreatorDB",
     "url": "https://creatordb.app/free-tools/trending-instagram-audio/",
     "week_label": "November 18, 2026",
-    "fetched_at": "2026-11-23T18:32:03+00:00",
+    "fetched_at": "2026-11-30T19:33:20+00:00",
     "items": [
       {
         "rank": 1,
@@ -29,8 +29,8 @@
           "DejxlsjNApj",
           "DdSd9ABqhhr"
         ],
-        "ireland_pos": 6,
-        "ireland_change": "-4"
+        "ireland_pos": 7,
+        "ireland_change": "-1"
       },
       {
         "rank": 2,
@@ -62,8 +62,8 @@
           "DfmvWJ-BQkK",
           "DfkZwmpxFPd"
         ],
-        "ireland_pos": 5,
-        "ireland_change": "+1"
+        "ireland_pos": 2,
+        "ireland_change": "+3"
       },
       {
         "rank": 4,
@@ -78,8 +78,8 @@
           "DfA3NMEScWn",
           "DfNuwlhyouV"
         ],
-        "ireland_pos": 8,
-        "ireland_change": "+6"
+        "ireland_pos": 4,
+        "ireland_change": "+4"
       },
       {
         "rank": 5,
@@ -95,8 +95,8 @@
           "DeHwD8fxZa9",
           "Ddt4IxARpz9"
         ],
-        "ireland_pos": 42,
-        "ireland_change": "-8"
+        "ireland_pos": null,
+        "ireland_change": null
       },
       {
         "rank": 6,
@@ -112,8 +112,8 @@
           "DfZ25EqsBiG",
           "DfaOMC2N7DF"
         ],
-        "ireland_pos": 41,
-        "ireland_change": "-13"
+        "ireland_pos": null,
+        "ireland_change": null
       },
       {
         "rank": 7,
@@ -127,8 +127,8 @@
         "example_reels": [
           "DfgBAbMqIkC"
         ],
-        "ireland_pos": null,
-        "ireland_change": null
+        "ireland_pos": 35,
+        "ireland_change": "+21"
       },
       {
         "rank": 8,
@@ -239,7 +239,7 @@
   "business_audio": {
     "source": "SocialPilot",
     "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
-    "fetched_at": "2026-11-23T18:32:04+00:00",
+    "fetched_at": "2026-11-30T19:33:21+00:00",
     "items": [
       {
         "rank": 1,
@@ -433,475 +433,475 @@
   "ireland_chart": {
     "source": "Kworb (Spotify Weekly Chart — Ireland)",
     "url": "https://kworb.net/spotify/country/ie_weekly.html",
-    "chart_date": "2026/11/19",
-    "fetched_at": "2026-11-23T18:32:05+00:00",
+    "chart_date": "2026/11/26",
+    "fetched_at": "2026-11-30T19:33:22+00:00",
     "items": [
       {
         "pos": 1,
         "change": "=",
         "artist": "Ashe",
         "title": "Stop The Wedding!",
-        "weeks": 15,
+        "weeks": 16,
         "peak": "1",
-        "streams": 354294
+        "streams": 342774
       },
       {
         "pos": 2,
-        "change": "+1",
-        "artist": "Jamie Miller",
-        "title": "Babydoll",
-        "weeks": 9,
-        "peak": "2",
-        "streams": 341946
+        "change": "+3",
+        "artist": "Wham!",
+        "title": "Last Christmas",
+        "weeks": 103,
+        "peak": "1",
+        "streams": 335536
       },
       {
         "pos": 3,
-        "change": "+2",
-        "artist": "Kingfishr",
-        "title": "The Sun Will Never Settle",
-        "weeks": 26,
-        "peak": "1",
-        "streams": 297275
+        "change": "-1",
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "weeks": 10,
+        "peak": "2",
+        "streams": 325601
       },
       {
         "pos": 4,
-        "change": "=",
-        "artist": "Sam Fender",
-        "title": "Rein Me In (w/ Olivia Dean )",
-        "weeks": 74,
+        "change": "+4",
+        "artist": "Mariah Carey",
+        "title": "All I Want for Christmas Is You",
+        "weeks": 105,
         "peak": "1",
-        "streams": 286890
+        "streams": 303317
       },
       {
         "pos": 5,
-        "change": "+1",
-        "artist": "Wham!",
-        "title": "Last Christmas",
-        "weeks": 102,
-        "peak": "1",
-        "streams": 280326
+        "change": "+2",
+        "artist": "Noah Kahan",
+        "title": "Willing and Able",
+        "weeks": 31,
+        "peak": "5",
+        "streams": 284378
       },
       {
         "pos": 6,
-        "change": "-4",
-        "artist": "Tate McRae",
-        "title": "Housewife",
-        "weeks": 5,
+        "change": "-3",
+        "artist": "Kingfishr",
+        "title": "The Sun Will Never Settle",
+        "weeks": 27,
         "peak": "1",
-        "streams": 275851
+        "streams": 266356
       },
       {
         "pos": 7,
-        "change": "+3",
-        "artist": "Noah Kahan",
-        "title": "Willing and Able",
-        "weeks": 30,
-        "peak": "7",
-        "streams": 245043
+        "change": "-1",
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "weeks": 6,
+        "peak": "1",
+        "streams": 258239
       },
       {
         "pos": 8,
-        "change": "+6",
-        "artist": "Mariah Carey",
-        "title": "All I Want for Christmas Is You",
-        "weeks": 104,
+        "change": "-4",
+        "artist": "Sam Fender",
+        "title": "Rein Me In (w/ Olivia Dean )",
+        "weeks": 75,
         "peak": "1",
-        "streams": 242936
+        "streams": 254352
       },
       {
         "pos": 9,
-        "change": "=",
-        "artist": "Olivia Rodrigo",
-        "title": "stupid song",
-        "weeks": 23,
-        "peak": "1",
-        "streams": 208323
+        "change": "+34",
+        "artist": "Justice",
+        "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+        "weeks": 4,
+        "peak": "9",
+        "streams": 244938
       },
       {
         "pos": 10,
-        "change": "+2",
-        "artist": "Olivia Dean",
-        "title": "Man I Need",
-        "weeks": 66,
-        "peak": "1",
-        "streams": 200300
+        "change": "+14",
+        "artist": "Brenda Lee",
+        "title": "Rockin' Around The Christmas Tree",
+        "weeks": 78,
+        "peak": "2",
+        "streams": 217080
       },
       {
         "pos": 11,
-        "change": "-4",
-        "artist": "sombr",
-        "title": "My Body Isn't Ready",
-        "weeks": 20,
-        "peak": "6",
-        "streams": 195646
+        "change": "+10",
+        "artist": "The Pogues",
+        "title": "Fairytale of New York (w/ Kirsty MacColl )",
+        "weeks": 104,
+        "peak": "1",
+        "streams": 212742
       },
       {
         "pos": 12,
-        "change": "-4",
-        "artist": "Fontaines D.C.",
-        "title": "Japan",
-        "weeks": 5,
-        "peak": "5",
-        "streams": 195086
+        "change": "+8",
+        "artist": "Kelly Clarkson",
+        "title": "Underneath the Tree",
+        "weeks": 66,
+        "peak": "7",
+        "streams": 210780
       },
       {
         "pos": 13,
-        "change": "+2",
-        "artist": "Kingfishr",
-        "title": "Killeagh",
-        "weeks": 98,
-        "peak": "1",
-        "streams": 193693
+        "change": "+13",
+        "artist": "Bobby Helms",
+        "title": "Jingle Bell Rock",
+        "weeks": 71,
+        "peak": "4",
+        "streams": 203522
       },
       {
         "pos": 14,
-        "change": "-1",
-        "artist": "Abigail Rose",
-        "title": "Betty's in the Band (w/ Weston Hunter )",
-        "weeks": 10,
-        "peak": "9",
-        "streams": 187688
+        "change": "-3",
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "weeks": 21,
+        "peak": "6",
+        "streams": 196306
       },
       {
         "pos": 15,
-        "change": "+36",
-        "artist": "sombr",
-        "title": "My Body Isn't Ready - Orchestral Version from Sound City",
-        "weeks": 2,
+        "change": "+2",
+        "artist": "Noah Kahan",
+        "title": "Orbiter",
+        "weeks": 30,
         "peak": "15",
-        "streams": 185889
+        "streams": 194842
       },
       {
         "pos": 16,
-        "change": "+1",
-        "artist": "Olivia Rodrigo",
-        "title": "the cure",
-        "weeks": 26,
-        "peak": "2",
-        "streams": 184871
+        "change": "+7",
+        "artist": "Ariana Grande",
+        "title": "Santa Tell Me",
+        "weeks": 85,
+        "peak": "5",
+        "streams": 194602
       },
       {
         "pos": 17,
-        "change": "+5",
-        "artist": "Noah Kahan",
-        "title": "Orbiter",
-        "weeks": 29,
-        "peak": "17",
-        "streams": 178594
+        "change": "-3",
+        "artist": "Abigail Rose",
+        "title": "Betty's in the Band (w/ Weston Hunter )",
+        "weeks": 11,
+        "peak": "9",
+        "streams": 191577
       },
       {
         "pos": 18,
-        "change": "-2",
-        "artist": "Ella Langley",
-        "title": "Choosin' Texas",
-        "weeks": 45,
-        "peak": "3",
-        "streams": 177650
+        "change": "-9",
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "weeks": 24,
+        "peak": "1",
+        "streams": 189830
       },
       {
         "pos": 19,
-        "change": "-8",
-        "artist": "Zach Bryan",
-        "title": "Lies (w/ Lana Del Rey )",
-        "weeks": 5,
-        "peak": "2",
-        "streams": 176998
+        "change": "-4",
+        "artist": "sombr",
+        "title": "My Body Isn't Ready - Orchestral Version from Sound City",
+        "weeks": 3,
+        "peak": "15",
+        "streams": 186654
       },
       {
         "pos": 20,
-        "change": "+17",
-        "artist": "Kelly Clarkson",
-        "title": "Underneath the Tree",
-        "weeks": 65,
-        "peak": "7",
-        "streams": 171527
+        "change": "-7",
+        "artist": "Kingfishr",
+        "title": "Killeagh",
+        "weeks": 99,
+        "peak": "1",
+        "streams": 181882
       },
       {
         "pos": 21,
-        "change": "+9",
-        "artist": "The Pogues",
-        "title": "Fairytale of New York (w/ Kirsty MacColl )",
-        "weeks": 103,
-        "peak": "1",
-        "streams": 170850
+        "change": "+13",
+        "artist": "Sia",
+        "title": "Snowman",
+        "weeks": 47,
+        "peak": "10",
+        "streams": 178860
       },
       {
         "pos": 22,
-        "change": "-4",
-        "artist": "SIENNA SPIRO",
-        "title": "Great Expectation",
-        "weeks": 20,
-        "peak": "5",
-        "streams": 167396
+        "change": "-12",
+        "artist": "Olivia Dean",
+        "title": "Man I Need",
+        "weeks": 67,
+        "peak": "1",
+        "streams": 177058
       },
       {
         "pos": 23,
-        "change": "+23",
-        "artist": "Ariana Grande",
-        "title": "Santa Tell Me",
-        "weeks": 84,
+        "change": "-11",
+        "artist": "Fontaines D.C.",
+        "title": "Japan",
+        "weeks": 6,
         "peak": "5",
-        "streams": 157735
+        "streams": 176717
       },
       {
         "pos": 24,
-        "change": "+26",
-        "artist": "Brenda Lee",
-        "title": "Rockin' Around The Christmas Tree",
-        "weeks": 77,
+        "change": "-8",
+        "artist": "Olivia Rodrigo",
+        "title": "the cure",
+        "weeks": 27,
         "peak": "2",
-        "streams": 155851
+        "streams": 174605
       },
       {
         "pos": 25,
-        "change": "-6",
-        "artist": "Amble",
-        "title": "The Swell",
-        "weeks": 21,
-        "peak": "2",
-        "streams": 145217
+        "change": "-7",
+        "artist": "Ella Langley",
+        "title": "Choosin' Texas",
+        "weeks": 46,
+        "peak": "3",
+        "streams": 168221
       },
       {
         "pos": 26,
-        "change": "+27",
-        "artist": "Bobby Helms",
-        "title": "Jingle Bell Rock",
-        "weeks": 70,
-        "peak": "4",
-        "streams": 144817
+        "change": "-7",
+        "artist": "Zach Bryan",
+        "title": "Lies (w/ Lana Del Rey )",
+        "weeks": 6,
+        "peak": "2",
+        "streams": 167806
       },
       {
         "pos": 27,
-        "change": "NEW",
-        "artist": "Kingfishr",
-        "title": "Weight Of The Feather",
-        "weeks": 1,
-        "peak": "27",
-        "streams": 143859
+        "change": "+11",
+        "artist": "Darlene Love",
+        "title": "Christmas (Baby Please Come Home)",
+        "weeks": 54,
+        "peak": "14",
+        "streams": 165317
       },
       {
         "pos": 28,
-        "change": "+3",
-        "artist": "P!nk",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "weeks": 40,
-        "peak": "9",
-        "streams": 140184
+        "change": "+29",
+        "artist": "Noah Kahan",
+        "title": "Draw You Out (w/ The Hunger Games )",
+        "weeks": 8,
+        "peak": "17",
+        "streams": 158544
       },
       {
         "pos": 29,
-        "change": "-4",
-        "artist": "Kings of Leon",
-        "title": "Wait for Me",
-        "weeks": 14,
-        "peak": "25",
-        "streams": 139321
+        "change": "-7",
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "weeks": 21,
+        "peak": "5",
+        "streams": 154972
       },
       {
         "pos": 30,
-        "change": "-9",
-        "artist": "Fontaines D.C.",
-        "title": "Marianne",
-        "weeks": 14,
-        "peak": "3",
-        "streams": 138622
+        "change": "-3",
+        "artist": "Kingfishr",
+        "title": "Weight Of The Feather",
+        "weeks": 2,
+        "peak": "27",
+        "streams": 153624
       },
       {
         "pos": 31,
-        "change": "-11",
-        "artist": "ADÉLA",
-        "title": "Nicole Kidman",
-        "weeks": 11,
-        "peak": "11",
-        "streams": 135992
+        "change": "+15",
+        "artist": "Andy Williams",
+        "title": "It's the Most Wonderful Time of the Year",
+        "weeks": 80,
+        "peak": "6",
+        "streams": 147728
       },
       {
         "pos": 32,
-        "change": "-9",
-        "artist": "sombr",
-        "title": "Homewrecker",
-        "weeks": 41,
-        "peak": "4",
-        "streams": 132557
+        "change": "+29",
+        "artist": "Dean Martin",
+        "title": "Let It Snow! Let It Snow! Let It Snow!",
+        "weeks": 59,
+        "peak": "6",
+        "streams": 144959
       },
       {
         "pos": 33,
-        "change": "-7",
-        "artist": "Bella Kay",
-        "title": "iloveitiloveitiloveit",
-        "weeks": 43,
-        "peak": "1",
-        "streams": 132190
+        "change": "-4",
+        "artist": "Kings of Leon",
+        "title": "Wait for Me",
+        "weeks": 15,
+        "peak": "25",
+        "streams": 142120
       },
       {
         "pos": 34,
-        "change": "+33",
-        "artist": "Sia",
-        "title": "Snowman",
-        "weeks": 46,
+        "change": "+56",
+        "artist": "José Feliciano",
+        "title": "Feliz Navidad",
+        "weeks": 61,
         "peak": "10",
-        "streams": 131455
+        "streams": 139305
       },
       {
         "pos": 35,
-        "change": "-11",
-        "artist": "ADÉLA",
-        "title": "Ain't In LA",
-        "weeks": 17,
-        "peak": "12",
-        "streams": 130205
+        "change": "+21",
+        "artist": "Michael Bublé",
+        "title": "It's Beginning to Look a Lot like Christmas",
+        "weeks": 87,
+        "peak": "4",
+        "streams": 138062
       },
       {
         "pos": 36,
-        "change": "-7",
-        "artist": "Amble",
-        "title": "Lonely Island",
-        "weeks": 112,
+        "change": "+37",
+        "artist": "The Ronettes",
+        "title": "Sleigh Ride",
+        "weeks": 62,
         "peak": "11",
-        "streams": 127583
+        "streams": 136471
       },
       {
         "pos": 37,
-        "change": "-2",
-        "artist": "STELLA LEFTY",
-        "title": "Boston",
-        "weeks": 33,
-        "peak": "12",
-        "streams": 126366
+        "change": "+16",
+        "artist": "Noah Kahan",
+        "title": "The Great Divide",
+        "weeks": 43,
+        "peak": "2",
+        "streams": 136417
       },
       {
         "pos": 38,
-        "change": "+38",
-        "artist": "Darlene Love",
-        "title": "Christmas (Baby Please Come Home)",
-        "weeks": 53,
-        "peak": "14",
-        "streams": 125747
+        "change": "-13",
+        "artist": "Amble",
+        "title": "The Swell",
+        "weeks": 22,
+        "peak": "2",
+        "streams": 135243
       },
       {
         "pos": 39,
-        "change": "-6",
-        "artist": "Paolo Nutini",
-        "title": "Candy",
-        "weeks": 225,
-        "peak": "15",
-        "streams": 124941
+        "change": "+37",
+        "artist": "Shakin' Stevens",
+        "title": "Merry Christmas Everyone",
+        "weeks": 68,
+        "peak": "7",
+        "streams": 134884
       },
       {
         "pos": 40,
-        "change": "-13",
-        "artist": "The Goo Goo Dolls",
-        "title": "Iris",
-        "weeks": 291,
-        "peak": "20",
-        "streams": 119998
+        "change": "+23",
+        "artist": "Noah Kahan",
+        "title": "Northern Attitude",
+        "weeks": 133,
+        "peak": "24",
+        "streams": 129315
       },
       {
         "pos": 41,
-        "change": "-13",
-        "artist": "Harry Styles",
-        "title": "Coming Up Roses",
-        "weeks": 12,
-        "peak": "13",
-        "streams": 117870
+        "change": "-8",
+        "artist": "Bella Kay",
+        "title": "iloveitiloveitiloveit",
+        "weeks": 44,
+        "peak": "1",
+        "streams": 128653
       },
       {
         "pos": 42,
-        "change": "-8",
-        "artist": "The Killers",
-        "title": "Mr. Brightside",
-        "weeks": 618,
-        "peak": "17",
-        "streams": 117595
+        "change": "-14",
+        "artist": "P!nk",
+        "title": "Just Give Me a Reason (w/ Nate Ruess )",
+        "weeks": 41,
+        "peak": "9",
+        "streams": 128566
       },
       {
         "pos": 43,
-        "change": "+90",
-        "artist": "Justice",
-        "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
-        "weeks": 3,
-        "peak": "43",
-        "streams": 116904
+        "change": "-12",
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "weeks": 12,
+        "peak": "11",
+        "streams": 127914
       },
       {
         "pos": 44,
-        "change": "-3",
-        "artist": "Malcolm Todd",
-        "title": "Earrings",
-        "weeks": 34,
-        "peak": "10",
-        "streams": 113342
+        "change": "-9",
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "weeks": 18,
+        "peak": "12",
+        "streams": 127638
       },
       {
         "pos": 45,
-        "change": "=",
-        "artist": "Fontaines D.C.",
-        "title": "Starburster",
-        "weeks": 114,
-        "peak": "13",
-        "streams": 113151
+        "change": "+27",
+        "artist": "Michael Bublé",
+        "title": "Holly Jolly Christmas",
+        "weeks": 69,
+        "peak": "11",
+        "streams": 126897
       },
       {
         "pos": 46,
-        "change": "+51",
-        "artist": "Andy Williams",
-        "title": "It's the Most Wonderful Time of the Year",
-        "weeks": 79,
-        "peak": "6",
-        "streams": 112732
+        "change": "-14",
+        "artist": "sombr",
+        "title": "Homewrecker",
+        "weeks": 42,
+        "peak": "4",
+        "streams": 126816
       },
       {
         "pos": 47,
-        "change": "-8",
-        "artist": "Amble",
-        "title": "Mary's Pub",
-        "weeks": 99,
-        "peak": "25",
-        "streams": 111741
+        "change": "-17",
+        "artist": "Fontaines D.C.",
+        "title": "Marianne",
+        "weeks": 15,
+        "peak": "3",
+        "streams": 125166
       },
       {
         "pos": 48,
-        "change": "=",
-        "artist": "Kingfishr",
-        "title": "Diamonds & Roses",
-        "weeks": 78,
-        "peak": "5",
-        "streams": 111582
+        "change": "+20",
+        "artist": "Noah Kahan",
+        "title": "Staying Still",
+        "weeks": 18,
+        "peak": "43",
+        "streams": 119966
       },
       {
         "pos": 49,
-        "change": "+10",
-        "artist": "Buffalo Traffic Jam",
-        "title": "Fool's Gold",
-        "weeks": 52,
-        "peak": "48",
-        "streams": 109499
+        "change": "+18",
+        "artist": "Band Aid",
+        "title": "Do They Know It's Christmas? - 1984 Version",
+        "weeks": 79,
+        "peak": "4",
+        "streams": 118619
       },
       {
         "pos": 50,
-        "change": "-14",
-        "artist": "sombr",
-        "title": "12 to 12",
-        "weeks": 69,
-        "peak": "3",
-        "streams": 108392
+        "change": "+10",
+        "artist": "Noah Kahan",
+        "title": "Doors",
+        "weeks": 31,
+        "peak": "6",
+        "streams": 118248
       }
     ]
   },
   "analysis": {
     "week_summary": "'Housewife' by Tate McRae leads Instagram Reels this week (Heat 86). 1 seasonal or returning sounds are back (All I Want for Christmas Is You). The best opportunity right now is 'Housewife': high heat and not yet crowded.",
     "key_takeaways": [
-      "Reels × Ireland crossover: 'Housewife' (#6 in Ireland), 'Stop the Wedding!' (#1 in Ireland), 'Last Christmas' (#5 in Ireland). These are the strongest local signals.",
+      "Reels × Ireland crossover: 'Housewife' (#7 in Ireland), 'Stop the Wedding!' (#1 in Ireland), 'Last Christmas' (#2 in Ireland). These are the strongest local signals.",
       "6 of 14 tracked sounds are rising: move early on 'Stop the Wedding!', 'Coming Up Roses', 'November'.",
       "'It's Beginning to Look a Lot Like Christmas' already has 1M+ reels, so you need a strong hook to stand out.",
       "Most major-label songs may be blocked for Business accounts: reuse the same formats with original audio or a voiceover."
     ],
-    "ireland_signal": "Also charting in Ireland: Housewife (#6), Stop the Wedding! (#1), Last Christmas (#5). Irish acts in the top 20: Kingfishr, Fontaines D.C.. Good material for Irish-pride content.",
+    "ireland_signal": "Also charting in Ireland: Housewife (#7), Stop the Wedding! (#1), Last Christmas (#2). Irish acts in the top 20: Kingfishr. Good material for Irish-pride content.",
     "audio_picks": [
       {
         "title": "Housewife",
         "artist": "Tate McRae",
-        "why_now": "Heat 86, peaking, #6 in Ireland",
+        "why_now": "Heat 86, peaking, #7 in Ireland",
         "best_for": "Be Your Own Housewife / Work-behind-the-dream",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Be Your Own Housewife / Work-behind-the-dream') with a library track or voiceover."
       },
@@ -915,21 +915,21 @@
       {
         "title": "All I Want for Christmas Is You",
         "artist": "Mariah Carey",
-        "why_now": "Heat 66, returning, #8 in Ireland",
+        "why_now": "Heat 66, returning, #4 in Ireland",
         "best_for": "Holiday Season Opener / Gym Wish List",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Holiday Season Opener / Gym Wish List') with a library track or voiceover."
       },
       {
         "title": "Mr. Brightside",
         "artist": "The Killers",
-        "why_now": "Heat 64, peaking, #42 in Ireland",
+        "why_now": "Heat 64, peaking",
         "best_for": "fitness studios, bars and pubs, high school and local sports teams, vintage stores, music venues",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Going Back to Our Roots / High-energy Throwback') with a library track or voiceover."
       },
       {
         "title": "Last Christmas",
         "artist": "Wham!",
-        "why_now": "Heat 68, peaking, #5 in Ireland",
+        "why_now": "Heat 68, peaking, #2 in Ireland",
         "best_for": "holiday events and attractions, tourism boards, photo studios, bars and restaurants, retail stores",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Christmas Season Announcement / Holiday Reveal') with a library track or voiceover."
       }
@@ -946,12 +946,12 @@
         ],
         "hashtags": [
           "#education",
-          "#onlinelearning",
           "#elearning",
           "#edtech",
-          "#maryimmaculatecollege",
+          "#studygram",
           "#tusireland",
-          "#leavingcert"
+          "#leavingcert",
+          "#caoireland"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -969,12 +969,12 @@
         ],
         "hashtags": [
           "#business",
-          "#socialmediamarketing",
           "#contentmarketing",
           "#branding",
-          "#irishbusiness",
+          "#marketingtips",
           "#irishsmallbusiness",
-          "#limerickbusiness"
+          "#limerickbusiness",
+          "#womeninbusinessireland"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -992,12 +992,12 @@
         ],
         "hashtags": [
           "#technology",
-          "#aitools",
           "#chatgpt",
           "#machinelearning",
-          "#aimarketing",
+          "#automation",
           "#generativeai",
-          "#aiforbusiness"
+          "#aiforbusiness",
+          "#techireland"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -1015,12 +1015,12 @@
         ],
         "hashtags": [
           "#shoplocal",
-          "#shoplocalireland",
           "#supportlocalireland",
           "#irishmade",
-          "#limerickmade",
+          "#madeinireland",
           "#claremade",
-          "#shoplocallimerick"
+          "#shoplocallimerick",
+          "#limerickshops"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1040,12 +1040,12 @@
         ],
         "hashtags": [
           "#food",
-          "#irishfood",
           "#foodireland",
           "#irelandfoodie",
-          "#limerickfood",
+          "#coffeeshop",
           "#limerickeats",
-          "#limerickfoodie"
+          "#limerickfoodie",
+          "#milkmarketlimerick"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1065,12 +1065,12 @@
         ],
         "hashtags": [
           "#fitness",
-          "#fitnessmotivation",
           "#personaltrainer",
           "#selfcare",
-          "#limerickfitness",
+          "#mentalhealthmatters",
           "#limerickrunners",
-          "#fitnessireland"
+          "#fitnessireland",
+          "#irishfitness"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -1088,12 +1088,12 @@
         ],
         "hashtags": [
           "#beauty",
-          "#nailart",
           "#lashes",
           "#hairstylist",
-          "#irishbeauty",
+          "#makeupartist",
           "#irishmua",
-          "#limericksalon"
+          "#limericksalon",
+          "#limerickhair"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1113,12 +1113,12 @@
         ],
         "hashtags": [
           "#travel",
-          "#discoverireland",
           "#visitireland",
           "#irelandtravel",
-          "#visitlimerick",
+          "#wildatlanticway",
           "#lovelimerick",
-          "#adare"
+          "#adare",
+          "#kingjohnscastle"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -1136,12 +1136,12 @@
         ],
         "hashtags": [
           "#fashion",
-          "#outfitinspo",
           "#streetstyle",
           "#fitcheck",
-          "#limerickfashion",
+          "#sustainablefashion",
           "#limerickstyle",
-          "#irishfashion"
+          "#irishfashion",
+          "#irishstyle"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1153,7 +1153,7 @@
       }
     },
     "limerick_local": {
-      "headline": "Seasonal and local content wins this week: Black Friday is in 4 days.",
+      "headline": "Seasonal and local content wins this week: Cyber Monday is in 0 days.",
       "ideas": [
         "A 'best of Limerick' Reel: 5 local spots in 15 seconds, made as a Collab post with a neighbouring business.",
         "Behind-the-scenes with a real local face: your team, a customer or a student.",
@@ -1174,9 +1174,9 @@
       ]
     },
     "opportunities": [
-      "Black Friday (2026-11-27): plan content now.",
       "Cyber Monday (2026-11-30): plan content now.",
       "Giving Tuesday (2026-12-01): plan content now.",
+      "Traditional Christmas shopping day (8 Dec) (2026-12-08): plan content now.",
       "Early movers: Stop the Wedding!, Coming Up Roses, November."
     ],
     "watch_out": [
@@ -1185,7 +1185,7 @@
     ],
     "_meta": {
       "model": "Rule-based engine (no AI key)",
-      "generated_at": "2026-11-23T18:32:05+00:00",
+      "generated_at": "2026-11-30T19:33:22+00:00",
       "kind": "rules"
     }
   }
