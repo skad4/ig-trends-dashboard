@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T19:33:22+00:00",
-  "week": "2026-W49",
+  "updated_at": "2026-12-07T19:58:09+00:00",
+  "week": "2026-W50",
   "source_status": {
     "CreatorDB": "updated",
     "SocialPilot": "updated",
@@ -13,7 +13,7 @@
     "source": "CreatorDB",
     "url": "https://creatordb.app/free-tools/trending-instagram-audio/",
     "week_label": "November 18, 2026",
-    "fetched_at": "2026-11-30T19:33:20+00:00",
+    "fetched_at": "2026-12-07T19:58:07+00:00",
     "items": [
       {
         "rank": 1,
@@ -29,8 +29,8 @@
           "DejxlsjNApj",
           "DdSd9ABqhhr"
         ],
-        "ireland_pos": 7,
-        "ireland_change": "-1"
+        "ireland_pos": 19,
+        "ireland_change": "-12"
       },
       {
         "rank": 2,
@@ -45,8 +45,8 @@
           "DepAbQ0oL41",
           "Dfm99QxJ8np"
         ],
-        "ireland_pos": 1,
-        "ireland_change": "="
+        "ireland_pos": 8,
+        "ireland_change": "-7"
       },
       {
         "rank": 3,
@@ -62,8 +62,8 @@
           "DfmvWJ-BQkK",
           "DfkZwmpxFPd"
         ],
-        "ireland_pos": 2,
-        "ireland_change": "+3"
+        "ireland_pos": 1,
+        "ireland_change": "+1"
       },
       {
         "rank": 4,
@@ -78,8 +78,8 @@
           "DfA3NMEScWn",
           "DfNuwlhyouV"
         ],
-        "ireland_pos": 4,
-        "ireland_change": "+4"
+        "ireland_pos": 2,
+        "ireland_change": "+2"
       },
       {
         "rank": 5,
@@ -127,8 +127,8 @@
         "example_reels": [
           "DfgBAbMqIkC"
         ],
-        "ireland_pos": 35,
-        "ireland_change": "+21"
+        "ireland_pos": 22,
+        "ireland_change": "+13"
       },
       {
         "rank": 8,
@@ -239,683 +239,700 @@
   "business_audio": {
     "source": "SocialPilot",
     "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
-    "fetched_at": "2026-11-30T19:33:21+00:00",
+    "fetched_at": "2026-12-07T19:58:08+00:00",
     "items": [
       {
         "rank": 1,
-        "title": "Time",
-        "artist": "Pink Floyd",
+        "title": "Deck The Halls (Jazz)",
+        "artist": "Global Genius",
         "stage": "Peak",
-        "mood": "Reflective, cinematic",
-        "best_for": "fashion boutiques, hair salons, dance and skating schools, family businesses, personal trainers",
-        "idea": "Fashion boutique: a childhood dress-up photo, then the owner in this season’s collection",
+        "mood": "Jazzy, festive",
+        "best_for": "hotels and resorts, home decor stores, holiday attractions, Christmas tree lots, gift shops",
+        "idea": "Hotel: the lobby decorated in fast cuts, ending on your holiday giveaway",
         "ideas": [
-          "Fashion boutique: a childhood dress-up photo, then the owner in this season’s collection",
-          "Family business: the founder’s first day, then the team today",
-          "Dance school: a student’s first recital, then their latest performance",
-          "Personal trainer: a client’s day one, then the same move today"
+          "Hotel: the lobby decorated in fast cuts, ending on your holiday giveaway",
+          "Home decor store: a plain bedroom given the full festive treatment, one item per beat",
+          "Holiday attraction: the countdown to your lighting night, with the date on screen",
+          "Christmas tree lot: “how I created my tree,” with each step and product named"
         ],
-        "about": "This is the “then and now” sound of the month. Creators start with a childhood photo, then cut to who they are today, with a line like “I’ve loved fashion since I came out the womb.” One skater used it for a comeback at 50, and it passed 130K plays.",
-        "reels": 467000
+        "about": "This is the holiday sound brands are reaching for this week. Rockefeller Center used it for Santa’s arrival ahead of its December 2 tree lighting. TUI Blue ran a holiday giveaway on it, and a George Home ad used it for a festive bedroom makeover. A “how I created my tree” build on it passed 241K likes.",
+        "reels": 971000
       },
       {
         "rank": 2,
-        "title": "Last Christmas",
-        "artist": "Wham!",
+        "title": "white xmas",
+        "artist": "Sabrina Carpenter",
         "stage": "Peak",
-        "mood": "Nostalgic, festive",
-        "best_for": "holiday events and attractions, tourism boards, photo studios, bars and restaurants, retail stores",
-        "idea": "Holiday attraction: the lights switching on for the first night, from one bulb to the whole display",
+        "mood": "Flirty, festive",
+        "best_for": "boutiques and online shops, hair salons, local markets and attractions, accessories brands, gift shops",
+        "idea": "Boutique: the holiday sale, one product per beat, with the end date on screen",
         "ideas": [
-          "Holiday attraction: the lights switching on for the first night, from one bulb to the whole display",
-          "Photo studio: friends in the holiday photo booth, one pose per beat",
-          "Bar: the first holiday cocktail menu of the year, poured and garnished",
-          "Retail store: the front window going from fall to full Christmas"
+          "Boutique: the holiday sale, one product per beat, with the end date on screen",
+          "Hair salon: a festive color reveal with the formula on screen",
+          "Local market: a holiday Sunday, from the parking lot to the market stalls",
+          "Gift shop: a giveaway, “tag who you’re shopping for”"
         ],
-        "about": "The “Christmas music is allowed now” sound. Ten of the Reels on its page went up between November 13 and 16. Tourism brands are already on it: Arizona’s tourism account used it to announce a million-light holiday show.",
-        "reels": 944000
+        "about": "Sabrina Carpenter’s holiday track has become the go-to sound for holiday sales and giveaways. A UK creator’s £1,500 Tesco Christmas giveaway on it pulled 57K comments. Shops are using it for “25% off until December 4” posts, and Florida’s Cauley Square used it to promote its holiday Sundays.",
+        "reels": 145000
       },
       {
         "rank": 3,
-        "title": "It's Beginning to Look a Lot like Christmas",
-        "artist": "Michael Bublé",
-        "stage": "Peak",
-        "mood": "Classic, cozy",
-        "best_for": "bakeries, home decor stores, interior designers, real estate agents, luxury retail",
-        "idea": "Bakery: a plain tray of brownies turned into Christmas trees, step by step",
+        "title": "Vogue (Single Version)",
+        "artist": "Madonna",
+        "stage": "Rising",
+        "mood": "Sleek, confident",
+        "best_for": "hair salons, fashion boutiques, shoe stores, photographers, dance studios",
+        "idea": "Hair salon: a roller set to finished volume, one pose per beat",
         "ideas": [
-          "Bakery: a plain tray of brownies turned into Christmas trees, step by step",
-          "Home decor store: an empty shelf to a full holiday display in five cuts",
-          "Real estate agent: a listing staged for the holidays, front door to living room",
-          "Interior designer: one room, before and after holiday styling"
+          "Hair salon: a roller set to finished volume, one pose per beat",
+          "Fashion boutique: three days, six outfits, all from the new drop",
+          "Shoe store: one pair styled three ways",
+          "Photographer: a studio shoot, posed on every beat"
         ],
-        "about": "The title does the work here. It’s the sound for “the decorations are going up” Reels, from a brand-new house dressed for Christmas (2.5M plays) to the holiday decor at Dior’s Paris flagship. Food creators are using it too, like a Christmas brownie tutorial that passed 247K plays.",
-        "reels": 1800000
+        "about": "“Strike a pose” is back. All 56 top Reels on its audio page went up in November, and 14 of them since November 24. Hairstylists use it for “the things that make sense in a hairstylist’s brain,” and fashion creators use it for outfit rotations.",
+        "reels": 113000
       },
       {
         "rank": 4,
-        "title": "Christmas Market",
-        "artist": "Eoneun",
-        "stage": "Rising",
-        "mood": "Cozy, twinkly",
-        "best_for": "gift shops, home decor brands, coffee shops, photo studios, hotels",
-        "idea": "Gift shop: a slow walk past every holiday shelf, ending at the till",
+        "title": "Who You Share it with",
+        "artist": "Layup",
+        "stage": "Peak",
+        "mood": "Warm, grateful",
+        "best_for": "family businesses, artists and makers, restaurants, coaches, nonprofits",
+        "idea": "Family business: the team this year, from the first day to the holiday party",
         "ideas": [
-          "Gift shop: a slow walk past every holiday shelf, ending at the till",
-          "Coffee shop: the holiday drink built layer by layer, with the recipe on screen",
-          "Photo studio: the holiday set, lit up, with your hourly rate on screen",
-          "Hotel: the lobby tree, the fireplace, and a room turned down for the night"
+          "Family business: the team this year, from the first day to the holiday party",
+          "Artist: thank-you clips of the customers and shops that stocked your work",
+          "Restaurant: the regulars who made this year, one table at a time",
+          "Coach: what you learned this year, ending on what’s next in 2027"
         ],
-        "about": "A soft instrumental that went from 72K to 89K Reels in three days. Shops and home creators use it for slow holiday corners: a coffee bar, a decorated kitchen, a store in full Christmas mode. Many end with “comment SHOP” for a link.",
-        "reels": 89000
+        "about": "The year-end gratitude sound. Families used it for Thanksgiving, and creators are using it for “I learned a lot about myself in 2026” posts. Small businesses use it to thank the people behind them, like one artist’s “let’s support each other” Reel.",
+        "reels": 1100000
       },
       {
         "rank": 5,
-        "title": "November",
-        "artist": "Past Day",
+        "title": "Three Hand Jack",
+        "artist": "Brian Withycombe",
         "stage": "Rising",
-        "mood": "Calm, wintry",
-        "best_for": "cafes and matcha bars, outdoor and swim brands, plant shops, wellness coaches, local tourism",
-        "idea": "Matcha bar: a whisked matcha on a grey afternoon, steam rising",
+        "mood": "Light, homey",
+        "best_for": "food brands, gift and home shops, estate sales and antique dealers, cafes, florists",
+        "idea": "Food brand: a leftovers recipe built step by step with your product",
         "ideas": [
-          "Matcha bar: a whisked matcha on a grey afternoon, steam rising",
-          "Swim brand: a cold-water dip, from the shiver to the smile",
-          "Plant shop: winter care for one plant, in three quiet shots",
-          "Wellness coach: a slow November morning routine, one habit per clip"
+          "Food brand: a leftovers recipe built step by step with your product",
+          "Gift shop: five hostess gifts under $30, one per beat",
+          "Estate sale company: a walk-through of this weekend’s sale, with the dates on screen",
+          "Florist: a holiday table centerpiece, from bare vase to finished"
         ],
-        "about": "The month’s own background track. It’s used for November photo dumps, colder-weather walks, and calm reflection clips. Kevin Bacon used it for a November dip in the Irish Sea (574K plays).",
-        "reels": 142000
+        "about": "The oldest of its top Reels date from October 31, and it’s already at 188K Reels. It backs cozy, practical clips. Cello Cheese used it for a Thanksgiving leftovers sandwich, Seed to Stem for hostess gifts, and an Oregon estate-sale company for its December sale.",
+        "reels": 188000
       },
       {
         "rank": 6,
-        "title": "Coming Up Roses",
-        "artist": "Harry Styles",
-        "stage": "Rising",
-        "mood": "Warm, grateful",
-        "best_for": "small business owners, florists, wedding photographers, cafes, life and career coaches",
-        "idea": "Small business: a year of tiny wins, from the first order to this week’s packing table",
+        "title": "DROP IT LIKE IT’S HOT x STAYIN’ ALIVE (ALTÉGO MIX)",
+        "artist": "altego_music",
+        "stage": "Peak",
+        "mood": "Bold, empowering",
+        "best_for": "fashion brands, fitness studios, beauty brands, coaches, personal stylists",
+        "idea": "Fashion brand: one bold piece, zoomed in, with “wear it like you mean it”",
         "ideas": [
-          "Small business: a year of tiny wins, from the first order to this week’s packing table",
-          "Florist: a week in the shop, one bouquet per beat",
-          "Wedding photographer: favorite candid moments from this season’s weddings",
-          "Coach: “you’ve done more than you think” with client wins on screen"
+          "Fashion brand: one bold piece, zoomed in, with “wear it like you mean it”",
+          "Fitness studio: a member’s best lift, ending on one line of encouragement",
+          "Beauty brand: a bare face to a full look, with a confidence message on screen",
+          "Coach: one sentence your clients need to hear this month"
         ],
-        "about": "It went from 49K to 116K Reels in under three weeks. The format is “silly little life”: fast cuts of small, happy moments. One creator shared her template, and that Reel passed 837K plays. Others use it for “you’ve done more than you think” messages.",
-        "reels": 116000
+        "about": "The confidence sound. Creators zoom in on a single message, like “you’re stronger than you think.” Fearne Cotton used it for “the biggest rebellion is liking yourself.” Paris label Vassia Kostara paired it with “wear it like you mean it.”",
+        "reels": 736000
       },
       {
         "rank": 7,
-        "title": "Stop The Wedding!",
-        "artist": "Ashe",
-        "stage": "Rising",
-        "mood": "Dramatic, cheeky",
-        "best_for": "skincare and beauty brands, bakeries, bridal shops, event planners, gift shops",
-        "idea": "Skincare brand: “stop the wedding, our holiday bundle just dropped”",
+        "title": "These Words",
+        "artist": "Natasha Bedingfield, Badger",
+        "stage": "Peak",
+        "mood": "Bright, upbeat",
+        "best_for": "gyms and climbing walls, wedding and event planners, community groups, travel brands, pet businesses",
+        "idea": "Climbing gym: last night’s social event, from the first climb to the group photo",
         "ideas": [
-          "Skincare brand: “stop the wedding, our holiday bundle just dropped”",
-          "Bakery: an objection mid-ceremony because the cake hasn’t been tasted yet",
-          "Bridal shop: a bride stopping the try-on because she found “the one” dress",
-          "Gift shop: a giveaway, “tag the friend who would stop the wedding”"
+          "Climbing gym: last night’s social event, from the first climb to the group photo",
+          "Wedding planner: a year of weddings, one tradition per beat",
+          "Community group: this season’s meetups in 15 seconds",
+          "Pet business: a happy-dog montage from this month’s clients"
         ],
-        "about": "It’s #4 on Spotify in the U.S., and its Reel count more than doubled in under three weeks. The hook is dramatic: “stop the wedding, but…” followed by something small or funny. Brands are using it for giveaways, like a skincare bundle with @bev.skin.",
-        "reels": 82000
+        "about": "This remix of the 2000s UK pop hit backs feel-good recaps. Boulder UK used it to recap a packed Rab Women’s Social night. A wedding planner used it to celebrate the cultures and traditions they get to see at weddings.",
+        "reels": 323000
       },
       {
         "rank": 8,
-        "title": "I Knew It, I Knew You",
-        "artist": "Taylor Swift",
+        "title": "Easy",
+        "artist": "Commodores",
         "stage": "Peak",
-        "mood": "Sweet, sentimental",
-        "best_for": "coffee shops, family photographers, farms and farm shops, travel and lifestyle brands, toy stores",
-        "idea": "Coffee shop: the morning ritual, from the first pour to the first sip",
+        "mood": "Mellow, easygoing",
+        "best_for": "pottery and craft studios, hair salons, cafes, bakeries, home organizers",
+        "idea": "Pottery studio: one glaze combo, from dipping to the kiln reveal",
         "ideas": [
-          "Coffee shop: the morning ritual, from the first pour to the first sip",
-          "Family photographer: a family session, ending on one candid laugh",
-          "Farm shop: a couple running the farm, one chore per beat",
-          "Toy store: two staff back to back, then a dance among the shelves"
+          "Pottery studio: one glaze combo, from dipping to the kiln reveal",
+          "Hair salon: an easy holiday style, done in three steps",
+          "Cafe: a slow Sunday morning, from unlocking the door to the first pour",
+          "Home organizer: one drawer, reset in a single calm take"
         ],
-        "about": "Taylor Swift’s song from Toy Story 5 has turned into a soft “this is my life” sound. Couples, families, and small lifestyle brands set it under everyday moments. The other format is a back-to-back bump that breaks into a coordinated dance.",
-        "reels": 275000
+        "about": "The “easy like Sunday morning” sound for calm process Reels. A pottery studio uses it for its “non-basic glaze combos” series, and a pixie-cut creator used it for an “easy one-and-done” styling routine.",
+        "reels": 142000
       },
       {
         "rank": 9,
-        "title": "BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
-        "artist": "altego_music",
-        "stage": "Peak",
-        "mood": "Hype, flashy",
-        "best_for": "lash and nail artists, fitness brands, cheer and dance teams, motorbike and car shops, videographers",
-        "idea": "Lash artist: a new set revealed in three angles, one per beat drop",
+        "title": "Yellow",
+        "artist": "Coldplay",
+        "stage": "Rising",
+        "mood": "Glowing, hopeful",
+        "best_for": "florists, hotels and afternoon tea venues, jewelers, event decorators, candle shops",
+        "idea": "Florist: a yellow winter bouquet built stem by stem",
         "ideas": [
-          "Lash artist: a new set revealed in three angles, one per beat drop",
-          "Fitness brand: a day of meals with your Black Friday code on screen",
-          "Dance team: a teaser of the show, cut before the big moment",
-          "Videographer: your best transitions of the year in 15 seconds"
+          "Florist: a yellow winter bouquet built stem by stem",
+          "Hotel: afternoon tea set up for the holidays, ending on the booking link",
+          "Jeweler: gold pieces catching the light, one per beat",
+          "Event decorator: a room going from plain to full sparkle"
         ],
-        "about": "A high-energy mashup for “look at this” reveals. Lash artists use it for set reveals, and a fitness creator used it to share a Black Friday discount code. It’s a strong fit for Black Friday teasers this week.",
-        "reels": 674000
+        "about": "The “hello December” sound. Creators pair it with sparkly, golden moments and wishes for the month ahead. Rachel Stevens used it for a festive afternoon at Claridge’s with the caption “It’s time, the sparkles are out,” and flower shop Julian’s Flores used it too.",
+        "reels": 65000
       },
       {
         "rank": 10,
-        "title": "Mr. Brightside",
-        "artist": "The Killers",
+        "title": "You Make My Dreams (Come True)",
+        "artist": "Daryl Hall & John Oates",
         "stage": "Peak",
-        "mood": "Anthemic, nostalgic",
-        "best_for": "fitness studios, bars and pubs, high school and local sports teams, vintage stores, music venues",
-        "idea": "Fitness studio: one class, set to the build, ending on the chorus",
+        "mood": "Joyful, upbeat",
+        "best_for": "restaurants and new openings, city and tourism accounts, food trucks, bakeries, local event organizers",
+        "idea": "New restaurant: the line outside on opening day, cut to the first order handed over",
         "ideas": [
-          "Fitness studio: one class, set to the build, ending on the chorus",
-          "Bar: throwback night, from the first round to the singalong",
-          "Sports team: the season so far, ending on the record",
-          "Vintage store: 2000s fits, one per beat"
+          "New restaurant: the line outside on opening day, cut to the first order handed over",
+          "City account: this weekend’s holiday events, one per beat",
+          "Food truck: the busiest hour of the week in 15 seconds",
+          "Bakery: first tray of holiday cookies out of the oven for National Cookie Day (December 4)"
         ],
-        "about": "The millennial anthem is back in the U.S. Spotify top 15. Creators use it for “going back to our roots” throwbacks and high-energy workouts. A jump-rope studio’s Reel passed 124K plays.",
-        "reels": 102000
+        "about": "The feel-good sound for big local news. Orem City in Utah used it for people camping out ahead of a Raising Cane’s grand opening. Food creators use it for fun, fast clips of the places they love.",
+        "reels": 984000
       },
       {
         "rank": 11,
-        "title": "The Blue Danube Waltz",
-        "artist": "Royal Symphony Orchestra",
-        "stage": "Rising",
-        "mood": "Elegant, tongue-in-cheek",
-        "best_for": "pilates and yoga studios, cleaning services, pet groomers, tailors and dressmakers, boutiques",
-        "idea": "Pilates studio: resetting the reformers after class, filmed like a waltz",
+        "title": "oh yeah?",
+        "artist": "Steve Lacy",
+        "stage": "Peak",
+        "mood": "Easy, optimistic",
+        "best_for": "travel and tour companies, cafes, bookshops, outdoor brands, local attractions",
+        "idea": "Tour company: one small adventure a day this December",
         "ideas": [
-          "Pilates studio: resetting the reformers after class, filmed like a waltz",
-          "Cleaning service: a spotless finish, one graceful wipe at a time",
-          "Pet groomer: a fluffy dog’s blow-dry, played completely straight",
-          "Boutique: a new-arrivals try-on, “for absolutely no reason”"
+          "Tour company: one small adventure a day this December",
+          "Cafe: a “side quest” to your new holiday drink, from the street to the first sip",
+          "Bookshop: a cozy afternoon browsing, ending on the staff pick",
+          "Outdoor brand: a frosty morning walk, one piece of gear per shot"
         ],
-        "about": "The joke is treating something ordinary like a grand ballet. A dressmaker’s battle with an apple slicer passed 1.2M plays, and a pilates instructor used it for a studio clean-up. Later also lists it for playful “every girl for absolutely no reason” hauls.",
-        "reels": 50000
+        "about": "The year-end “side quest” sound. Creators use it for “ending November thankful for what is” posts and small adventures. One “what’s life without side questing” Reel passed 40K likes.",
+        "reels": 339000
+      },
+      {
+        "rank": 12,
+        "title": "Ring Ring Ring",
+        "artist": "Tyler, The Creator",
+        "stage": "Rising",
+        "mood": "Breezy, playful",
+        "best_for": "hair salons, fashion boutiques, vintage stores, sunglasses and accessory brands, tanning studios",
+        "idea": "Hair salon: a bright blonde refresh, before and after",
+        "ideas": [
+          "Hair salon: a bright blonde refresh, before and after",
+          "Fashion boutique: “fall fits, except it’s winter already,” three looks",
+          "Vintage store: one jacket styled four ways",
+          "Accessory brand: the same outfit, three pairs of sunglasses"
+        ],
+        "about": "All 24 top Reels on its audio page went up in November. It’s the sound for fit checks and hair reveals with a sunny feel, like “feeling very California girl lately” and “casual fall fits except it’s winter already.”",
+        "reels": 69000
       }
     ]
   },
   "ireland_chart": {
     "source": "Kworb (Spotify Weekly Chart — Ireland)",
     "url": "https://kworb.net/spotify/country/ie_weekly.html",
-    "chart_date": "2026/11/26",
-    "fetched_at": "2026-11-30T19:33:22+00:00",
+    "chart_date": "2026/12/03",
+    "fetched_at": "2026-12-07T19:58:09+00:00",
     "items": [
       {
         "pos": 1,
-        "change": "=",
-        "artist": "Ashe",
-        "title": "Stop The Wedding!",
-        "weeks": 16,
+        "change": "+1",
+        "artist": "Wham!",
+        "title": "Last Christmas",
+        "weeks": 104,
         "peak": "1",
-        "streams": 342774
+        "streams": 478199
       },
       {
         "pos": 2,
-        "change": "+3",
-        "artist": "Wham!",
-        "title": "Last Christmas",
-        "weeks": 103,
+        "change": "+2",
+        "artist": "Mariah Carey",
+        "title": "All I Want for Christmas Is You",
+        "weeks": 106,
         "peak": "1",
-        "streams": 335536
+        "streams": 460898
       },
       {
         "pos": 3,
-        "change": "-1",
-        "artist": "Jamie Miller",
-        "title": "Babydoll",
-        "weeks": 10,
+        "change": "+7",
+        "artist": "Brenda Lee",
+        "title": "Rockin' Around The Christmas Tree",
+        "weeks": 79,
         "peak": "2",
-        "streams": 325601
+        "streams": 350342
       },
       {
         "pos": 4,
-        "change": "+4",
-        "artist": "Mariah Carey",
-        "title": "All I Want for Christmas Is You",
-        "weeks": 105,
-        "peak": "1",
-        "streams": 303317
+        "change": "-1",
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "weeks": 11,
+        "peak": "2",
+        "streams": 329732
       },
       {
         "pos": 5,
-        "change": "+2",
-        "artist": "Noah Kahan",
-        "title": "Willing and Able",
-        "weeks": 31,
-        "peak": "5",
-        "streams": 284378
+        "change": "+6",
+        "artist": "The Pogues",
+        "title": "Fairytale of New York (w/ Kirsty MacColl )",
+        "weeks": 105,
+        "peak": "1",
+        "streams": 328604
       },
       {
         "pos": 6,
-        "change": "-3",
-        "artist": "Kingfishr",
-        "title": "The Sun Will Never Settle",
-        "weeks": 27,
-        "peak": "1",
-        "streams": 266356
+        "change": "+6",
+        "artist": "Kelly Clarkson",
+        "title": "Underneath the Tree",
+        "weeks": 67,
+        "peak": "6",
+        "streams": 324431
       },
       {
         "pos": 7,
-        "change": "-1",
-        "artist": "Tate McRae",
-        "title": "Housewife",
-        "weeks": 6,
-        "peak": "1",
-        "streams": 258239
+        "change": "+6",
+        "artist": "Bobby Helms",
+        "title": "Jingle Bell Rock",
+        "weeks": 72,
+        "peak": "4",
+        "streams": 323063
       },
       {
         "pos": 8,
-        "change": "-4",
-        "artist": "Sam Fender",
-        "title": "Rein Me In (w/ Olivia Dean )",
-        "weeks": 75,
+        "change": "-7",
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "weeks": 17,
         "peak": "1",
-        "streams": 254352
+        "streams": 320013
       },
       {
         "pos": 9,
-        "change": "+34",
-        "artist": "Justice",
-        "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
-        "weeks": 4,
-        "peak": "9",
-        "streams": 244938
-      },
-      {
-        "pos": 10,
-        "change": "+14",
-        "artist": "Brenda Lee",
-        "title": "Rockin' Around The Christmas Tree",
-        "weeks": 78,
-        "peak": "2",
-        "streams": 217080
-      },
-      {
-        "pos": 11,
-        "change": "+10",
-        "artist": "The Pogues",
-        "title": "Fairytale of New York (w/ Kirsty MacColl )",
-        "weeks": 104,
-        "peak": "1",
-        "streams": 212742
-      },
-      {
-        "pos": 12,
-        "change": "+8",
-        "artist": "Kelly Clarkson",
-        "title": "Underneath the Tree",
-        "weeks": 66,
-        "peak": "7",
-        "streams": 210780
-      },
-      {
-        "pos": 13,
-        "change": "+13",
-        "artist": "Bobby Helms",
-        "title": "Jingle Bell Rock",
-        "weeks": 71,
-        "peak": "4",
-        "streams": 203522
-      },
-      {
-        "pos": 14,
-        "change": "-3",
-        "artist": "sombr",
-        "title": "My Body Isn't Ready",
-        "weeks": 21,
-        "peak": "6",
-        "streams": 196306
-      },
-      {
-        "pos": 15,
-        "change": "+2",
-        "artist": "Noah Kahan",
-        "title": "Orbiter",
-        "weeks": 30,
-        "peak": "15",
-        "streams": 194842
-      },
-      {
-        "pos": 16,
         "change": "+7",
         "artist": "Ariana Grande",
         "title": "Santa Tell Me",
-        "weeks": 85,
+        "weeks": 86,
         "peak": "5",
-        "streams": 194602
+        "streams": 311601
+      },
+      {
+        "pos": 10,
+        "change": "+11",
+        "artist": "Sia",
+        "title": "Snowman",
+        "weeks": 48,
+        "peak": "10",
+        "streams": 275665
+      },
+      {
+        "pos": 11,
+        "change": "-3",
+        "artist": "Sam Fender",
+        "title": "Rein Me In (w/ Olivia Dean )",
+        "weeks": 76,
+        "peak": "1",
+        "streams": 265386
+      },
+      {
+        "pos": 12,
+        "change": "+20",
+        "artist": "Dean Martin",
+        "title": "Let It Snow! Let It Snow! Let It Snow!",
+        "weeks": 60,
+        "peak": "6",
+        "streams": 264008
+      },
+      {
+        "pos": 13,
+        "change": "+14",
+        "artist": "Darlene Love",
+        "title": "Christmas (Baby Please Come Home)",
+        "weeks": 55,
+        "peak": "13",
+        "streams": 260402
+      },
+      {
+        "pos": 14,
+        "change": "-8",
+        "artist": "Kingfishr",
+        "title": "The Sun Will Never Settle",
+        "weeks": 28,
+        "peak": "1",
+        "streams": 259097
+      },
+      {
+        "pos": 15,
+        "change": "+19",
+        "artist": "José Feliciano",
+        "title": "Feliz Navidad",
+        "weeks": 62,
+        "peak": "10",
+        "streams": 254164
+      },
+      {
+        "pos": 16,
+        "change": "-11",
+        "artist": "Noah Kahan",
+        "title": "Willing and Able",
+        "weeks": 32,
+        "peak": "5",
+        "streams": 250348
       },
       {
         "pos": 17,
-        "change": "-3",
-        "artist": "Abigail Rose",
-        "title": "Betty's in the Band (w/ Weston Hunter )",
-        "weeks": 11,
-        "peak": "9",
-        "streams": 191577
+        "change": "+14",
+        "artist": "Andy Williams",
+        "title": "It's the Most Wonderful Time of the Year",
+        "weeks": 81,
+        "peak": "6",
+        "streams": 243422
       },
       {
         "pos": 18,
-        "change": "-9",
-        "artist": "Olivia Rodrigo",
-        "title": "stupid song",
-        "weeks": 24,
-        "peak": "1",
-        "streams": 189830
+        "change": "+18",
+        "artist": "The Ronettes",
+        "title": "Sleigh Ride",
+        "weeks": 63,
+        "peak": "11",
+        "streams": 243095
       },
       {
         "pos": 19,
-        "change": "-4",
-        "artist": "sombr",
-        "title": "My Body Isn't Ready - Orchestral Version from Sound City",
-        "weeks": 3,
-        "peak": "15",
-        "streams": 186654
+        "change": "-12",
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "weeks": 7,
+        "peak": "1",
+        "streams": 240397
       },
       {
         "pos": 20,
-        "change": "-7",
-        "artist": "Kingfishr",
-        "title": "Killeagh",
-        "weeks": 99,
-        "peak": "1",
-        "streams": 181882
+        "change": "-11",
+        "artist": "Justice",
+        "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+        "weeks": 5,
+        "peak": "9",
+        "streams": 235050
       },
       {
         "pos": 21,
-        "change": "+13",
-        "artist": "Sia",
-        "title": "Snowman",
-        "weeks": 47,
-        "peak": "10",
-        "streams": 178860
+        "change": "+18",
+        "artist": "Shakin' Stevens",
+        "title": "Merry Christmas Everyone",
+        "weeks": 69,
+        "peak": "7",
+        "streams": 225592
       },
       {
         "pos": 22,
-        "change": "-12",
-        "artist": "Olivia Dean",
-        "title": "Man I Need",
-        "weeks": 67,
-        "peak": "1",
-        "streams": 177058
+        "change": "+13",
+        "artist": "Michael Bublé",
+        "title": "It's Beginning to Look a Lot like Christmas",
+        "weeks": 88,
+        "peak": "4",
+        "streams": 221671
       },
       {
         "pos": 23,
-        "change": "-11",
-        "artist": "Fontaines D.C.",
-        "title": "Japan",
-        "weeks": 6,
-        "peak": "5",
-        "streams": 176717
+        "change": "+26",
+        "artist": "Band Aid",
+        "title": "Do They Know It's Christmas? - 1984 Version",
+        "weeks": 80,
+        "peak": "4",
+        "streams": 217805
       },
       {
         "pos": 24,
-        "change": "-8",
-        "artist": "Olivia Rodrigo",
-        "title": "the cure",
-        "weeks": 27,
-        "peak": "2",
-        "streams": 174605
+        "change": "-10",
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "weeks": 22,
+        "peak": "6",
+        "streams": 212484
       },
       {
         "pos": 25,
-        "change": "-7",
-        "artist": "Ella Langley",
-        "title": "Choosin' Texas",
-        "weeks": 46,
-        "peak": "3",
-        "streams": 168221
+        "change": "+28",
+        "artist": "John Lennon",
+        "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
+        "weeks": 41,
+        "peak": "12",
+        "streams": 203108
       },
       {
         "pos": 26,
-        "change": "-7",
-        "artist": "Zach Bryan",
-        "title": "Lies (w/ Lana Del Rey )",
-        "weeks": 6,
-        "peak": "2",
-        "streams": 167806
+        "change": "+19",
+        "artist": "Michael Bublé",
+        "title": "Holly Jolly Christmas",
+        "weeks": 70,
+        "peak": "11",
+        "streams": 199764
       },
       {
         "pos": 27,
-        "change": "+11",
-        "artist": "Darlene Love",
-        "title": "Christmas (Baby Please Come Home)",
-        "weeks": 54,
-        "peak": "14",
-        "streams": 165317
+        "change": "+28",
+        "artist": "Paul McCartney",
+        "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+        "weeks": 38,
+        "peak": "15",
+        "streams": 195752
       },
       {
         "pos": 28,
-        "change": "+29",
-        "artist": "Noah Kahan",
-        "title": "Draw You Out (w/ The Hunger Games )",
-        "weeks": 8,
-        "peak": "17",
-        "streams": 158544
+        "change": "-10",
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "weeks": 25,
+        "peak": "1",
+        "streams": 195237
       },
       {
         "pos": 29,
-        "change": "-7",
-        "artist": "SIENNA SPIRO",
-        "title": "Great Expectation",
-        "weeks": 21,
-        "peak": "5",
-        "streams": 154972
+        "change": "+38",
+        "artist": "Chris Rea",
+        "title": "Driving Home for Christmas - 2019 Remaster",
+        "weeks": 45,
+        "peak": "10",
+        "streams": 182529
       },
       {
         "pos": 30,
-        "change": "-3",
-        "artist": "Kingfishr",
-        "title": "Weight Of The Feather",
-        "weeks": 2,
-        "peak": "27",
-        "streams": 153624
+        "change": "+35",
+        "artist": "Mykola Dmytrovych Leontovych",
+        "title": "Carol of the Bells (w/ John Williams )",
+        "weeks": 46,
+        "peak": "24",
+        "streams": 179732
       },
       {
         "pos": 31,
-        "change": "+15",
-        "artist": "Andy Williams",
-        "title": "It's the Most Wonderful Time of the Year",
-        "weeks": 80,
-        "peak": "6",
-        "streams": 147728
+        "change": "-6",
+        "artist": "Ella Langley",
+        "title": "Choosin' Texas",
+        "weeks": 47,
+        "peak": "3",
+        "streams": 176897
       },
       {
         "pos": 32,
-        "change": "+29",
-        "artist": "Dean Martin",
-        "title": "Let It Snow! Let It Snow! Let It Snow!",
-        "weeks": 59,
-        "peak": "6",
-        "streams": 144959
+        "change": "-10",
+        "artist": "Olivia Dean",
+        "title": "Man I Need",
+        "weeks": 68,
+        "peak": "1",
+        "streams": 176500
       },
       {
         "pos": 33,
-        "change": "-4",
-        "artist": "Kings of Leon",
-        "title": "Wait for Me",
-        "weeks": 15,
-        "peak": "25",
-        "streams": 142120
+        "change": "-13",
+        "artist": "Kingfishr",
+        "title": "Killeagh",
+        "weeks": 100,
+        "peak": "1",
+        "streams": 175584
       },
       {
         "pos": 34,
-        "change": "+56",
-        "artist": "José Feliciano",
-        "title": "Feliz Navidad",
-        "weeks": 61,
-        "peak": "10",
-        "streams": 139305
+        "change": "-10",
+        "artist": "Olivia Rodrigo",
+        "title": "the cure",
+        "weeks": 28,
+        "peak": "2",
+        "streams": 175091
       },
       {
         "pos": 35,
-        "change": "+21",
-        "artist": "Michael Bublé",
-        "title": "It's Beginning to Look a Lot like Christmas",
-        "weeks": 87,
-        "peak": "4",
-        "streams": 138062
+        "change": "+24",
+        "artist": "Justin Bieber",
+        "title": "Mistletoe",
+        "weeks": 67,
+        "peak": "22",
+        "streams": 174635
       },
       {
         "pos": 36,
-        "change": "+37",
-        "artist": "The Ronettes",
-        "title": "Sleigh Ride",
-        "weeks": 62,
-        "peak": "11",
-        "streams": 136471
+        "change": "-19",
+        "artist": "Abigail Rose",
+        "title": "Betty's in the Band (w/ Weston Hunter )",
+        "weeks": 12,
+        "peak": "9",
+        "streams": 172937
       },
       {
         "pos": 37,
-        "change": "+16",
-        "artist": "Noah Kahan",
-        "title": "The Great Divide",
-        "weeks": 43,
-        "peak": "2",
-        "streams": 136417
+        "change": "+34",
+        "artist": "Nat King Cole",
+        "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+        "weeks": 11,
+        "peak": "37",
+        "streams": 171807
       },
       {
         "pos": 38,
-        "change": "-13",
-        "artist": "Amble",
-        "title": "The Swell",
+        "change": "-9",
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
         "weeks": 22,
-        "peak": "2",
-        "streams": 135243
+        "peak": "5",
+        "streams": 170829
       },
       {
         "pos": 39,
-        "change": "+37",
-        "artist": "Shakin' Stevens",
-        "title": "Merry Christmas Everyone",
-        "weeks": 68,
-        "peak": "7",
-        "streams": 134884
+        "change": "-11",
+        "artist": "Noah Kahan",
+        "title": "Draw You Out (w/ The Hunger Games )",
+        "weeks": 9,
+        "peak": "17",
+        "streams": 165566
       },
       {
         "pos": 40,
-        "change": "+23",
+        "change": "-25",
         "artist": "Noah Kahan",
-        "title": "Northern Attitude",
-        "weeks": 133,
-        "peak": "24",
-        "streams": 129315
+        "title": "Orbiter",
+        "weeks": 31,
+        "peak": "15",
+        "streams": 165054
       },
       {
         "pos": 41,
-        "change": "-8",
-        "artist": "Bella Kay",
-        "title": "iloveitiloveitiloveit",
-        "weeks": 44,
-        "peak": "1",
-        "streams": 128653
+        "change": "-18",
+        "artist": "Fontaines D.C.",
+        "title": "Japan",
+        "weeks": 7,
+        "peak": "5",
+        "streams": 164373
       },
       {
         "pos": 42,
-        "change": "-14",
-        "artist": "P!nk",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "weeks": 41,
-        "peak": "9",
-        "streams": 128566
+        "change": "-23",
+        "artist": "sombr",
+        "title": "My Body Isn't Ready - Orchestral Version from Sound City",
+        "weeks": 4,
+        "peak": "15",
+        "streams": 160074
       },
       {
         "pos": 43,
-        "change": "-12",
-        "artist": "ADÉLA",
-        "title": "Nicole Kidman",
-        "weeks": 12,
-        "peak": "11",
-        "streams": 127914
+        "change": "-17",
+        "artist": "Zach Bryan",
+        "title": "Lies (w/ Lana Del Rey )",
+        "weeks": 7,
+        "peak": "2",
+        "streams": 154807
       },
       {
         "pos": 44,
-        "change": "-9",
-        "artist": "ADÉLA",
-        "title": "Ain't In LA",
-        "weeks": 18,
-        "peak": "12",
-        "streams": 127638
+        "change": "+52",
+        "artist": "Elton John",
+        "title": "Step Into Christmas",
+        "weeks": 60,
+        "peak": "13",
+        "streams": 153618
       },
       {
         "pos": 45,
-        "change": "+27",
-        "artist": "Michael Bublé",
-        "title": "Holly Jolly Christmas",
-        "weeks": 69,
-        "peak": "11",
-        "streams": 126897
+        "change": "-4",
+        "artist": "Bella Kay",
+        "title": "iloveitiloveitiloveit",
+        "weeks": 45,
+        "peak": "1",
+        "streams": 137245
       },
       {
         "pos": 46,
-        "change": "-14",
-        "artist": "sombr",
-        "title": "Homewrecker",
-        "weeks": 42,
-        "peak": "4",
-        "streams": 126816
+        "change": "+55",
+        "artist": "Ed Sheeran",
+        "title": "Merry Christmas (w/ Elton John )",
+        "weeks": 30,
+        "peak": "7",
+        "streams": 132485
       },
       {
         "pos": 47,
-        "change": "-17",
-        "artist": "Fontaines D.C.",
-        "title": "Marianne",
-        "weeks": 15,
-        "peak": "3",
-        "streams": 125166
+        "change": "-1",
+        "artist": "sombr",
+        "title": "Homewrecker",
+        "weeks": 43,
+        "peak": "4",
+        "streams": 131114
       },
       {
         "pos": 48,
-        "change": "+20",
-        "artist": "Noah Kahan",
-        "title": "Staying Still",
-        "weeks": 18,
-        "peak": "43",
-        "streams": 119966
+        "change": "+60",
+        "artist": "Kelly Clarkson",
+        "title": "Santa, Can’t You Hear Me (w/ Ariana Grande )",
+        "weeks": 22,
+        "peak": "32",
+        "streams": 127993
       },
       {
         "pos": 49,
-        "change": "+18",
-        "artist": "Band Aid",
-        "title": "Do They Know It's Christmas? - 1984 Version",
-        "weeks": 79,
-        "peak": "4",
-        "streams": 118619
+        "change": "-19",
+        "artist": "Kingfishr",
+        "title": "Weight Of The Feather",
+        "weeks": 3,
+        "peak": "27",
+        "streams": 127325
       },
       {
         "pos": 50,
-        "change": "+10",
-        "artist": "Noah Kahan",
-        "title": "Doors",
-        "weeks": 31,
-        "peak": "6",
-        "streams": 118248
+        "change": "+133",
+        "artist": "Nat King Cole",
+        "title": "Deck The Hall - Remastered 1999",
+        "weeks": 3,
+        "peak": "50",
+        "streams": 126851
       }
     ]
   },
   "analysis": {
     "week_summary": "'Housewife' by Tate McRae leads Instagram Reels this week (Heat 86). 1 seasonal or returning sounds are back (All I Want for Christmas Is You). The best opportunity right now is 'Housewife': high heat and not yet crowded.",
     "key_takeaways": [
-      "Reels × Ireland crossover: 'Housewife' (#7 in Ireland), 'Stop the Wedding!' (#1 in Ireland), 'Last Christmas' (#2 in Ireland). These are the strongest local signals.",
+      "Reels × Ireland crossover: 'Housewife' (#19 in Ireland), 'Stop the Wedding!' (#8 in Ireland), 'Last Christmas' (#1 in Ireland). These are the strongest local signals.",
       "6 of 14 tracked sounds are rising: move early on 'Stop the Wedding!', 'Coming Up Roses', 'November'.",
       "'It's Beginning to Look a Lot Like Christmas' already has 1M+ reels, so you need a strong hook to stand out.",
       "Most major-label songs may be blocked for Business accounts: reuse the same formats with original audio or a voiceover."
     ],
-    "ireland_signal": "Also charting in Ireland: Housewife (#7), Stop the Wedding! (#1), Last Christmas (#2). Irish acts in the top 20: Kingfishr. Good material for Irish-pride content.",
+    "ireland_signal": "Also charting in Ireland: Housewife (#19), Stop the Wedding! (#8), Last Christmas (#1). Irish acts in the top 20: Kingfishr. Good material for Irish-pride content.",
     "audio_picks": [
       {
         "title": "Housewife",
         "artist": "Tate McRae",
-        "why_now": "Heat 86, peaking, #7 in Ireland",
+        "why_now": "Heat 86, peaking, #19 in Ireland",
         "best_for": "Be Your Own Housewife / Work-behind-the-dream",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Be Your Own Housewife / Work-behind-the-dream') with a library track or voiceover."
       },
       {
         "title": "Stop the Wedding!",
         "artist": "Ashe",
-        "why_now": "Heat 68, rising, #1 in Ireland",
-        "best_for": "skincare and beauty brands, bakeries, bridal shops, event planners, gift shops",
+        "why_now": "Heat 68, rising, #8 in Ireland",
+        "best_for": "Dramatic 'stop the Wedding' Reveal",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Dramatic 'stop the Wedding' Reveal') with a library track or voiceover."
       },
       {
         "title": "All I Want for Christmas Is You",
         "artist": "Mariah Carey",
-        "why_now": "Heat 66, returning, #4 in Ireland",
+        "why_now": "Heat 66, returning, #2 in Ireland",
         "best_for": "Holiday Season Opener / Gym Wish List",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Holiday Season Opener / Gym Wish List') with a library track or voiceover."
       },
@@ -923,22 +940,22 @@
         "title": "Mr. Brightside",
         "artist": "The Killers",
         "why_now": "Heat 64, peaking",
-        "best_for": "fitness studios, bars and pubs, high school and local sports teams, vintage stores, music venues",
+        "best_for": "Going Back to Our Roots / High-energy Throwback",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Going Back to Our Roots / High-energy Throwback') with a library track or voiceover."
       },
       {
         "title": "Last Christmas",
         "artist": "Wham!",
-        "why_now": "Heat 68, peaking, #2 in Ireland",
-        "best_for": "holiday events and attractions, tourism boards, photo studios, bars and restaurants, retail stores",
+        "why_now": "Heat 68, peaking, #1 in Ireland",
+        "best_for": "Christmas Season Announcement / Holiday Reveal",
         "business_account_tip": "If it's unavailable on a Business account, copy the format ('Christmas Season Announcement / Holiday Reveal') with a library track or voiceover."
       }
     ],
     "categories": {
       "Education": {
-        "headline": "'Going Back to Our Roots / High-energy Throwback' is the format to borrow this week, led by 'Mr. Brightside'.",
-        "content_idea": "Adapt the 'Going Back to Our Roots / High-energy Throwback' format to education: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Mr. Brightside — The Killers",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to education: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: talking-head tip with on-screen text over an instrumental (15–20s)",
           "Carousel: '5 things to learn this month' with a save CTA on the last slide",
@@ -946,12 +963,12 @@
         ],
         "hashtags": [
           "#education",
-          "#elearning",
           "#edtech",
           "#studygram",
-          "#tusireland",
+          "#lifelonglearning",
           "#leavingcert",
-          "#caoireland"
+          "#caoireland",
+          "#mbalife"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -960,21 +977,21 @@
         ]
       },
       "Business & Marketing": {
-        "headline": "'Silly Little Life / Gratitude Montage' is the format to borrow this week, led by 'Coming Up Roses'.",
-        "content_idea": "Adapt the 'Silly Little Life / Gratitude Montage' format to business & marketing: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Coming Up Roses — Harry Styles",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to business & marketing: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: before/after results montage",
           "Carousel: step-by-step checklist in 6 slides"
         ],
         "hashtags": [
           "#business",
-          "#contentmarketing",
           "#branding",
           "#marketingtips",
-          "#irishsmallbusiness",
+          "#businesstips",
           "#limerickbusiness",
-          "#womeninbusinessireland"
+          "#womeninbusinessireland",
+          "#startupireland"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -992,12 +1009,12 @@
         ],
         "hashtags": [
           "#technology",
-          "#chatgpt",
           "#machinelearning",
           "#automation",
-          "#generativeai",
+          "#nocode",
           "#aiforbusiness",
-          "#techireland"
+          "#techireland",
+          "#irishtech"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -1006,21 +1023,21 @@
         ]
       },
       "Local Business": {
-        "headline": "'Dramatic 'stop the Wedding' Reveal' is the format to borrow this week, led by 'Stop the Wedding!'.",
-        "content_idea": "Adapt the 'Dramatic 'stop the Wedding' Reveal' format to local business: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Stop the Wedding! — Ashe",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to local business: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: product/window reveal in 5 quick cuts",
           "Story: countdown sticker to your next offer"
         ],
         "hashtags": [
           "#shoplocal",
-          "#supportlocalireland",
           "#irishmade",
           "#madeinireland",
-          "#claremade",
+          "#buyirish",
           "#shoplocallimerick",
-          "#limerickshops"
+          "#limerickshops",
+          "#supportlocallimerick"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1031,21 +1048,21 @@
         ]
       },
       "Food & Drink": {
-        "headline": "'Dramatic 'stop the Wedding' Reveal' is the format to borrow this week, led by 'Stop the Wedding!'.",
-        "content_idea": "Adapt the 'Dramatic 'stop the Wedding' Reveal' format to food & drink: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Stop the Wedding! — Ashe",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to food & drink: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: menu items, one per beat",
           "Carousel: 'Where to eat in Limerick this month'"
         ],
         "hashtags": [
           "#food",
-          "#foodireland",
           "#irelandfoodie",
           "#coffeeshop",
-          "#limerickeats",
+          "#cafe",
           "#limerickfoodie",
-          "#milkmarketlimerick"
+          "#milkmarketlimerick",
+          "#clarefood"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1056,21 +1073,21 @@
         ]
       },
       "Fitness & Wellness": {
-        "headline": "'Going Back to Our Roots / High-energy Throwback' is the format to borrow this week, led by 'Mr. Brightside'.",
-        "content_idea": "Adapt the 'Going Back to Our Roots / High-energy Throwback' format to fitness & wellness: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Mr. Brightside — The Killers",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to fitness & wellness: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: Day 1 vs Day 100 member story",
           "Reel: short workout with a timer on screen"
         ],
         "hashtags": [
           "#fitness",
-          "#personaltrainer",
           "#selfcare",
           "#mentalhealthmatters",
-          "#limerickrunners",
+          "#runningcommunity",
           "#fitnessireland",
-          "#irishfitness"
+          "#irishfitness",
+          "#limerickgym"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -1079,21 +1096,21 @@
         ]
       },
       "Beauty": {
-        "headline": "'Dramatic 'stop the Wedding' Reveal' is the format to borrow this week, led by 'Stop the Wedding!'.",
-        "content_idea": "Adapt the 'Dramatic 'stop the Wedding' Reveal' format to beauty: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Stop the Wedding! — Ashe",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to beauty: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: menu of looks, one design per beat",
           "Reel: get-ready-with-me"
         ],
         "hashtags": [
           "#beauty",
-          "#lashes",
           "#hairstylist",
           "#makeupartist",
-          "#irishmua",
+          "#beautysalon",
           "#limericksalon",
-          "#limerickhair"
+          "#limerickhair",
+          "#limericknails"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1104,21 +1121,21 @@
         ]
       },
       "Travel & Tourism": {
-        "headline": "'Christmas Season Announcement / Holiday Reveal' is the format to borrow this week, led by 'Last Christmas'.",
-        "content_idea": "Adapt the 'Christmas Season Announcement / Holiday Reveal' format to travel & tourism: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "Last Christmas — Wham!",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to travel & tourism: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: slow cinematic landscape reveal",
           "Carousel: weekend itinerary from Limerick"
         ],
         "hashtags": [
           "#travel",
-          "#visitireland",
           "#irelandtravel",
           "#wildatlanticway",
-          "#lovelimerick",
+          "#loveireland",
           "#adare",
-          "#kingjohnscastle"
+          "#kingjohnscastle",
+          "#killaloe"
         ],
         "new_hashtags": [],
         "sample_copies": [
@@ -1127,21 +1144,21 @@
         ]
       },
       "Fashion": {
-        "headline": "'Treating the Mundane Like a Grand Ballet' is the format to borrow this week, led by 'The Blue Danube Waltz'.",
-        "content_idea": "Adapt the 'Treating the Mundane Like a Grand Ballet' format to fashion: one clear message, a hook in the first second and a clear call to action at the end.",
-        "suggested_audio": "The Blue Danube Waltz — Royal Symphony Orchestra",
+        "headline": "'Be Your Own Housewife / Work-behind-the-dream' is the format to borrow this week, led by 'Housewife'.",
+        "content_idea": "Adapt the 'Be Your Own Housewife / Work-behind-the-dream' format to fashion: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Housewife — Tate McRae",
         "video_formats": [
           "Reel: 3 outfits on the beat",
           "Carousel: one piece styled three ways"
         ],
         "hashtags": [
           "#fashion",
-          "#streetstyle",
           "#fitcheck",
           "#sustainablefashion",
-          "#limerickstyle",
+          "#vintagefashion",
           "#irishfashion",
-          "#irishstyle"
+          "#irishstyle",
+          "#irishdesigner"
         ],
         "new_hashtags": [
           "#limerickchristmas"
@@ -1153,7 +1170,7 @@
       }
     },
     "limerick_local": {
-      "headline": "Seasonal and local content wins this week: Cyber Monday is in 0 days.",
+      "headline": "Seasonal and local content wins this week: Traditional Christmas shopping day (8 Dec) is in 1 days.",
       "ideas": [
         "A 'best of Limerick' Reel: 5 local spots in 15 seconds, made as a Collab post with a neighbouring business.",
         "Behind-the-scenes with a real local face: your team, a customer or a student.",
@@ -1174,9 +1191,9 @@
       ]
     },
     "opportunities": [
-      "Cyber Monday (2026-11-30): plan content now.",
-      "Giving Tuesday (2026-12-01): plan content now.",
       "Traditional Christmas shopping day (8 Dec) (2026-12-08): plan content now.",
+      "Christmas Day (2026-12-25): plan content now.",
+      "St Stephen's Day (2026-12-26): plan content now.",
       "Early movers: Stop the Wedding!, Coming Up Roses, November."
     ],
     "watch_out": [
@@ -1185,7 +1202,7 @@
     ],
     "_meta": {
       "model": "Rule-based engine (no AI key)",
-      "generated_at": "2026-11-30T19:33:22+00:00",
+      "generated_at": "2026-12-07T19:58:09+00:00",
       "kind": "rules"
     }
   }
