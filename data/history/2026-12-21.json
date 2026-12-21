@@ -1,0 +1,1183 @@
+{
+  "updated_at": "2026-12-21T15:52:03+00:00",
+  "week": "2026-W52",
+  "source_status": {
+    "CreatorDB": "updated",
+    "SocialPilot": "updated",
+    "Kworb Ireland": "updated",
+    "Analysis": "updated (rule-based, no AI key)",
+    "IG profiles": "blocked this week (kept history)",
+    "LCS insights": "not connected"
+  },
+  "reels_audio": {
+    "source": "CreatorDB",
+    "url": "https://creatordb.app/free-tools/trending-instagram-audio/",
+    "week_label": "December 16, 2026",
+    "fetched_at": "2026-12-21T15:52:02+00:00",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Rockin' Around the Christmas Tree",
+        "artist": "Brenda Lee",
+        "trend": "Christmas Tree / Party Season",
+        "heat": 70,
+        "momentum": "Peaking",
+        "also_charting": "#1 Spotify US; #5 Apple Music US",
+        "reels": 2000000,
+        "example_reels": [],
+        "ireland_pos": 5,
+        "ireland_change": "-2"
+      },
+      {
+        "rank": 2,
+        "title": "It's the Most Wonderful Time of the Year",
+        "artist": "Andy Williams",
+        "trend": "Holiday Recipe / Festive Nails",
+        "heat": 69,
+        "momentum": "Peaking",
+        "also_charting": "#5 Spotify US; #9 Apple Music US",
+        "reels": 571000,
+        "example_reels": [],
+        "ireland_pos": 13,
+        "ireland_change": "+1"
+      },
+      {
+        "rank": 3,
+        "title": "Run Rudolph Run",
+        "artist": "Chuck Berry",
+        "trend": "Fast Festive / Elf on the Shelf",
+        "heat": 69,
+        "momentum": "Rising",
+        "also_charting": "#13 Spotify US; #29 Apple Music US",
+        "reels": 165000,
+        "example_reels": [],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 4,
+        "title": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love",
+        "trend": "Holiday Photo Ideas",
+        "heat": 68,
+        "momentum": "Peaking",
+        "also_charting": "#11 Spotify US; #17 Apple Music US",
+        "reels": 226000,
+        "example_reels": [],
+        "ireland_pos": 18,
+        "ireland_change": "-2"
+      },
+      {
+        "rank": 5,
+        "title": "Holly Jolly Christmas",
+        "artist": "Michael Bublé",
+        "trend": "Last-Minute Decorating",
+        "heat": 65,
+        "momentum": "Peaking",
+        "also_charting": "#15 Spotify US",
+        "reels": 939000,
+        "example_reels": [],
+        "ireland_pos": 20,
+        "ireland_change": "-2"
+      },
+      {
+        "rank": 6,
+        "title": "Underneath the Tree",
+        "artist": "Kelly Clarkson",
+        "trend": "Please Stop Asking Santa",
+        "heat": 63,
+        "momentum": "Rising",
+        "also_charting": "#9 Spotify US +1; #3 Apple Music US",
+        "reels": null,
+        "example_reels": [
+          "DeuLKX5onBA",
+          "DgF4tGYBydx"
+        ],
+        "ireland_pos": 6,
+        "ireland_change": "="
+      },
+      {
+        "rank": 7,
+        "title": "Summer Love",
+        "artist": "Justin Timberlake",
+        "trend": "Some People Call Me…",
+        "heat": 47,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": 74000,
+        "example_reels": [
+          "DckEW9NNVsJ"
+        ],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 8,
+        "title": "Santa Baby",
+        "artist": "Gwen Stefani",
+        "trend": "Luxury Wish List / Holiday Glam",
+        "heat": 46,
+        "momentum": "Peaking",
+        "also_charting": "Reels only",
+        "reels": 123000,
+        "example_reels": [
+          "DgRNn9ah7eN"
+        ],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 9,
+        "title": "Human Nature",
+        "artist": "Michael Jackson",
+        "trend": "City Night Walk",
+        "heat": 40,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": 234000,
+        "example_reels": [],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 10,
+        "title": "December Magic",
+        "artist": "Peaceful Reveries",
+        "trend": "Magical Winter Reveal",
+        "heat": 40,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": 195000,
+        "example_reels": [],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 11,
+        "title": "Driving Home for Christmas",
+        "artist": "Chris Rea",
+        "trend": "Holiday Errands / Travel Prep",
+        "heat": 38,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": 66000,
+        "example_reels": [],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 12,
+        "title": "Hot Cocoa Swing",
+        "artist": "Peaceful Reveries",
+        "trend": "Cozy Holiday Recipe / Home Reveal",
+        "heat": 38,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": 61000,
+        "example_reels": [],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 13,
+        "title": "Original Audio (card-payment Beeps / Festive Tune)",
+        "artist": "Original Audio · @ricothebullyrescue",
+        "trend": "Where Did All Your Money Go",
+        "heat": 33,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": null,
+        "example_reels": [
+          "DgBzAHxKpht"
+        ],
+        "ireland_pos": null,
+        "ireland_change": null
+      },
+      {
+        "rank": 14,
+        "title": "Mambo No. 5 (A Little Bit Of...)",
+        "artist": "Lou Bega",
+        "trend": "Copy the Monkey / Elf Splay Challenge",
+        "heat": 33,
+        "momentum": "Rising",
+        "also_charting": "Reels only",
+        "reels": null,
+        "example_reels": [
+          "Dfm99QxJ8np"
+        ],
+        "ireland_pos": null,
+        "ireland_change": null
+      }
+    ]
+  },
+  "business_audio": {
+    "source": "SocialPilot",
+    "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
+    "fetched_at": "2026-12-21T15:52:02+00:00",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Hot Cocoa Swing",
+        "artist": "Peaceful Reveries",
+        "stage": "Rising",
+        "mood": "Cozy, playful",
+        "best_for": "bakeries and candy shops, cafes, home decor stores, food brands, kitchenware shops",
+        "idea": "Bakery: a tray of holiday treats, from mixing bowl to gift box",
+        "ideas": [
+          "Bakery: a tray of holiday treats, from mixing bowl to gift box",
+          "Cafe: your hot cocoa, built step by step, with the price on screen",
+          "Home decor store: a cozy corner styled in five cuts, ending on “links in bio”",
+          "Food brand: a three-ingredient holiday recipe made with your product"
+        ],
+        "about": "This is the fastest-growing sound on the list. 56 of the 60 top Reels on its page went up after December 7. Recipe creators use it for easy holiday treats, like crockpot Christmas candy, and home stylists use it for cozy room reveals with links in bio.",
+        "reels": 61000
+      },
+      {
+        "rank": 2,
+        "title": "December Magic",
+        "artist": "Peaceful Reveries",
+        "stage": "Rising",
+        "mood": "Magical, wintry",
+        "best_for": "home decor brands, beauty brands, pet shops, hotels, Christmas markets",
+        "idea": "Home decor brand: a new holiday collection revealed one piece at a time",
+        "ideas": [
+          "Home decor brand: a new holiday collection revealed one piece at a time",
+          "Beauty brand: a winter makeup look, from bare skin to finished",
+          "Pet shop: a dog opening its first Christmas present",
+          "Hotel: an evening walk through the lobby lights and the snowy entrance"
+        ],
+        "about": "A soft holiday instrumental whose top Reels all date from November 30 onward, and it’s already near 200K Reels. It backs snowy walks, holiday launches, and festive pet clips. Kylie Cosmetics creators and a decor designer’s product launch both used it this week.",
+        "reels": 195000
+      },
+      {
+        "rank": 3,
+        "title": "Rockin’ Around the Christmas Tree",
+        "artist": "Brenda Lee",
+        "stage": "Peak",
+        "mood": "Festive, upbeat",
+        "best_for": "fashion boutiques, fitness studios, Christmas tree lots, event venues, party supply stores",
+        "idea": "Fashion boutique: party-season outfits, comfy to dressy, ending on “comment SHOP”",
+        "ideas": [
+          "Fashion boutique: party-season outfits, comfy to dressy, ending on “comment SHOP”",
+          "Fitness studio: a holiday-themed circuit, one move per beat",
+          "Christmas tree lot: a family picking their tree, from the lot to the living room",
+          "Event venue: the room set for a holiday party, from empty to full"
+        ],
+        "about": "The No. 1 song on Spotify in the U.S. right now. On Reels, it’s the sound for first Christmas trees, party-season outfits, and festive workouts. One fashion creator’s “party season outfits” Reel on it drew 1,700 comments.",
+        "reels": 2000000
+      },
+      {
+        "rank": 4,
+        "title": "Holly Jolly Christmas",
+        "artist": "Michael Bublé",
+        "stage": "Peak",
+        "mood": "Cheerful, classic",
+        "best_for": "home decor stores, toy stores, garden centers, restaurants, gift shops",
+        "idea": "Home decor store: “I was procrastinating too long,” then the tree done in fast cuts",
+        "ideas": [
+          "Home decor store: “I was procrastinating too long,” then the tree done in fast cuts",
+          "Toy store: this year’s most-wanted toys, one per beat",
+          "Garden center: wreaths and garlands, from bare to decorated",
+          "Restaurant: the holiday menu, one dish per beat"
+        ],
+        "about": "Michael Bublé posted on December 11 that the song is being streamed around 5 million times a day, and that Reel passed 517K likes. Creators use it for last-minute tree decorating and nostalgic holiday clips.",
+        "reels": 939000
+      },
+      {
+        "rank": 5,
+        "title": "Driving Home for Christmas",
+        "artist": "Chris Rea",
+        "stage": "Rising",
+        "mood": "Nostalgic, warm",
+        "best_for": "travel and luggage brands, car dealers and garages, fashion brands, airport and travel services, gift shops",
+        "idea": "Luggage brand: packing the weekend bag, ending on “back in stock”",
+        "ideas": [
+          "Luggage brand: packing the weekend bag, ending on “back in stock”",
+          "Garage: a winter car check before the drive home",
+          "Fashion brand: a travel-day outfit, from the front door to the car",
+          "Gift shop: last-minute gifts that fit in a carry-on"
+        ],
+        "about": "The UK classic is back as people head home for the holidays. Brands are using it this week: London bag brand Inka used it to say its weekend bags are back in stock, and Amsterdam menswear label Son of John used it for “Christmas errands.”",
+        "reels": 66000
+      },
+      {
+        "rank": 6,
+        "title": "Santa Baby",
+        "artist": "Gwen Stefani",
+        "stage": "Peak",
+        "mood": "Flirty, glamorous",
+        "best_for": "jewelers, makeup artists, fashion boutiques, perfume and beauty shops, luxury gift stores",
+        "idea": "Jeweler: one statement piece unboxed slowly, with the price on screen",
+        "ideas": [
+          "Jeweler: one statement piece unboxed slowly, with the price on screen",
+          "Makeup artist: a holiday glam look, ending on the lip",
+          "Fashion boutique: one scarf styled three ways",
+          "Beauty shop: the gift sets Santa should bring, one per beat"
+        ],
+        "about": "The wish-list sound for luxury gifts. This week it’s backing jewelry unboxings, like a rare emerald ring from Bayco, plus holiday glam makeup and outfit hacks.",
+        "reels": 123000
+      },
+      {
+        "rank": 7,
+        "title": "Snowman (Slowed Down)",
+        "artist": "Sia",
+        "stage": "Rising",
+        "mood": "Dreamy, tender",
+        "best_for": "tour companies, hotels, tourism boards, cafes, photographers",
+        "idea": "Tour company: the five best Christmas spots in your city, one per beat",
+        "ideas": [
+          "Tour company: the five best Christmas spots in your city, one per beat",
+          "Hotel: the view from a room on a snowy evening",
+          "Tourism board: your town’s Christmas market, slow and lit up",
+          "Photographer: a winter portrait session in the first snow"
+        ],
+        "about": "A slowed version of Sia’s holiday favorite, used for city Christmas guides and first-snow clips. Travel creators used it for a guide to December in New York City and for Strasbourg, France’s self-styled “Capital of Christmas.”",
+        "reels": 62000
+      },
+      {
+        "rank": 8,
+        "title": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love",
+        "stage": "Peak",
+        "mood": "Big, joyful",
+        "best_for": "photographers, pet businesses, florists, event planners, gift shops",
+        "idea": "Photographer: a Christmas photo setup at home, step by step",
+        "ideas": [
+          "Photographer: a Christmas photo setup at home, step by step",
+          "Pet groomer: a festive groom, from bath to bow",
+          "Florist: a holiday centerpiece built to the chorus",
+          "Event planner: a proposal or party set up for the holidays"
+        ],
+        "about": "A top-20 song on Spotify in both the U.S. and the UK this week. On Reels, it backs holiday photo ideas and festive moments. One creator’s “you don’t need a fancy studio to create beautiful Christmas photos” Reel passed 12K likes.",
+        "reels": 226000
+      },
+      {
+        "rank": 9,
+        "title": "Run Rudolph Run",
+        "artist": "Chuck Berry",
+        "stage": "Rising",
+        "mood": "Fast, fun",
+        "best_for": "running and fitness clubs, sporting goods stores, toy stores, pet businesses, family attractions",
+        "idea": "Run club: your holiday fun run, from the start line to the finish photo",
+        "ideas": [
+          "Run club: your holiday fun run, from the start line to the finish photo",
+          "Sporting goods store: festive gear, one item per beat",
+          "Toy store: three Elf on the Shelf setups using toys from your shelves",
+          "Family attraction: kids racing to meet Santa"
+        ],
+        "about": "It’s climbing the Spotify chart in the U.S. and the UK, and on Reels it’s the sound for anything quick and festive. A San Diego run club used it for its “Run Run Rudolph” holiday run, and it’s a favorite for fast Elf on the Shelf ideas.",
+        "reels": 165000
+      },
+      {
+        "rank": 10,
+        "title": "It’s the Most Wonderful Time of the Year",
+        "artist": "Andy Williams",
+        "stage": "Peak",
+        "mood": "Classic, celebratory",
+        "best_for": "bakeries and food creators, nail salons, retail stores, bars, local attractions",
+        "idea": "Bakery: your holiday dessert, then “comment ‘recipe’ and I’ll send it”",
+        "ideas": [
+          "Bakery: your holiday dessert, then “comment ‘recipe’ and I’ll send it”",
+          "Nail salon: Christmas nail sets, one per beat",
+          "Retail store: the last shopping weekend before Christmas, with your opening hours",
+          "Bar: the holiday cocktail menu, one drink per beat"
+        ],
+        "about": "A top-10 song on Spotify in the U.S. this week. On Reels, it’s backing holiday recipes and festive nails. One vegan food creator’s “comment ‘cheesecake’ for the recipe” Reel on it pulled almost 1,200 comments.",
+        "reels": 571000
+      },
+      {
+        "rank": 11,
+        "title": "Human Nature",
+        "artist": "Michael Jackson",
+        "stage": "Rising",
+        "mood": "Dreamy, warm",
+        "best_for": "hotels, tour companies, real estate agents, restaurants, city tourism accounts",
+        "idea": "Hotel: the walk from your door to the city’s best holiday lights",
+        "ideas": [
+          "Hotel: the walk from your door to the city’s best holiday lights",
+          "Tour company: a night tour in 15 seconds",
+          "Real estate agent: a city apartment at dusk, ending on the view",
+          "Restaurant: the window seat on a busy December night"
+        ],
+        "about": "The city-love sound. Creators are pairing it with night walks and skyline clips, especially in New York, where Reels about “the big apple” went up all week.",
+        "reels": 234000
+      },
+      {
+        "rank": 12,
+        "title": "Summer Love",
+        "artist": "Justin Timberlake",
+        "stage": "Rising",
+        "mood": "Smooth, nostalgic",
+        "best_for": "real estate agents, western wear and boot stores, car dealers, fitness coaches, boutiques",
+        "idea": "Real estate agent: a year of happy buyers, one set of keys per beat",
+        "ideas": [
+          "Real estate agent: a year of happy buyers, one set of keys per beat",
+          "Western wear store: one outfit, three ways to wear it",
+          "Car dealer: this week’s customers driving off the lot",
+          "Boutique: a 2000s throwback outfit, then the modern version"
+        ],
+        "about": "A 2000s throwback with a fresh run on Reels. A realtor used it to celebrate homeowners (“you’ve worked hard for those keys”), and western-wear creators used it at the National Finals Rodeo with Tecovas boots.",
+        "reels": 74000
+      }
+    ]
+  },
+  "ireland_chart": {
+    "source": "Kworb (Spotify Weekly Chart — Ireland)",
+    "url": "https://kworb.net/spotify/country/ie_weekly.html",
+    "chart_date": "2026/12/17",
+    "fetched_at": "2026-12-21T15:52:03+00:00",
+    "items": [
+      {
+        "pos": 1,
+        "change": "=",
+        "artist": "Wham!",
+        "title": "Last Christmas",
+        "weeks": 106,
+        "peak": "1",
+        "streams": 627797
+      },
+      {
+        "pos": 2,
+        "change": "=",
+        "artist": "Mariah Carey",
+        "title": "All I Want for Christmas Is You",
+        "weeks": 108,
+        "peak": "1",
+        "streams": 532408
+      },
+      {
+        "pos": 3,
+        "change": "+2",
+        "artist": "Bobby Helms",
+        "title": "Jingle Bell Rock",
+        "weeks": 74,
+        "peak": "3",
+        "streams": 461689
+      },
+      {
+        "pos": 4,
+        "change": "=",
+        "artist": "The Pogues",
+        "title": "Fairytale of New York (w/ Kirsty MacColl )",
+        "weeks": 107,
+        "peak": "1",
+        "streams": 457966
+      },
+      {
+        "pos": 5,
+        "change": "-2",
+        "artist": "Brenda Lee",
+        "title": "Rockin' Around The Christmas Tree",
+        "weeks": 81,
+        "peak": "2",
+        "streams": 438428
+      },
+      {
+        "pos": 6,
+        "change": "=",
+        "artist": "Kelly Clarkson",
+        "title": "Underneath the Tree",
+        "weeks": 69,
+        "peak": "6",
+        "streams": 398275
+      },
+      {
+        "pos": 7,
+        "change": "=",
+        "artist": "Ariana Grande",
+        "title": "Santa Tell Me",
+        "weeks": 88,
+        "peak": "5",
+        "streams": 386741
+      },
+      {
+        "pos": 8,
+        "change": "=",
+        "artist": "Sia",
+        "title": "Snowman",
+        "weeks": 50,
+        "peak": "8",
+        "streams": 381857
+      },
+      {
+        "pos": 9,
+        "change": "+4",
+        "artist": "José Feliciano",
+        "title": "Feliz Navidad",
+        "weeks": 64,
+        "peak": "9",
+        "streams": 360464
+      },
+      {
+        "pos": 10,
+        "change": "=",
+        "artist": "The Ronettes",
+        "title": "Sleigh Ride",
+        "weeks": 65,
+        "peak": "10",
+        "streams": 342199
+      },
+      {
+        "pos": 11,
+        "change": "=",
+        "artist": "Dean Martin",
+        "title": "Let It Snow! Let It Snow! Let It Snow!",
+        "weeks": 62,
+        "peak": "6",
+        "streams": 330896
+      },
+      {
+        "pos": 12,
+        "change": "+17",
+        "artist": "Elton John",
+        "title": "Step Into Christmas",
+        "weeks": 62,
+        "peak": "12",
+        "streams": 324783
+      },
+      {
+        "pos": 13,
+        "change": "+1",
+        "artist": "Andy Williams",
+        "title": "It's the Most Wonderful Time of the Year",
+        "weeks": 83,
+        "peak": "6",
+        "streams": 320852
+      },
+      {
+        "pos": 14,
+        "change": "-5",
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "weeks": 13,
+        "peak": "2",
+        "streams": 316507
+      },
+      {
+        "pos": 15,
+        "change": "+2",
+        "artist": "John Lennon",
+        "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
+        "weeks": 43,
+        "peak": "12",
+        "streams": 315675
+      },
+      {
+        "pos": 16,
+        "change": "+3",
+        "artist": "Shakin' Stevens",
+        "title": "Merry Christmas Everyone",
+        "weeks": 71,
+        "peak": "7",
+        "streams": 311795
+      },
+      {
+        "pos": 17,
+        "change": "-5",
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "weeks": 19,
+        "peak": "1",
+        "streams": 306915
+      },
+      {
+        "pos": 18,
+        "change": "-2",
+        "artist": "Darlene Love",
+        "title": "Christmas (Baby Please Come Home)",
+        "weeks": 57,
+        "peak": "13",
+        "streams": 305399
+      },
+      {
+        "pos": 19,
+        "change": "+1",
+        "artist": "Band Aid",
+        "title": "Do They Know It's Christmas? - 1984 Version",
+        "weeks": 82,
+        "peak": "4",
+        "streams": 292981
+      },
+      {
+        "pos": 20,
+        "change": "-2",
+        "artist": "Michael Bublé",
+        "title": "Holly Jolly Christmas",
+        "weeks": 72,
+        "peak": "11",
+        "streams": 292850
+      },
+      {
+        "pos": 21,
+        "change": "+1",
+        "artist": "Michael Bublé",
+        "title": "It's Beginning to Look a Lot like Christmas",
+        "weeks": 90,
+        "peak": "4",
+        "streams": 271881
+      },
+      {
+        "pos": 22,
+        "change": "-7",
+        "artist": "Sam Fender",
+        "title": "Rein Me In (w/ Olivia Dean )",
+        "weeks": 78,
+        "peak": "1",
+        "streams": 264340
+      },
+      {
+        "pos": 23,
+        "change": "+1",
+        "artist": "Nat King Cole",
+        "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+        "weeks": 13,
+        "peak": "23",
+        "streams": 262037
+      },
+      {
+        "pos": 24,
+        "change": "-1",
+        "artist": "Paul McCartney",
+        "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+        "weeks": 40,
+        "peak": "15",
+        "streams": 259901
+      },
+      {
+        "pos": 25,
+        "change": "+2",
+        "artist": "Chris Rea",
+        "title": "Driving Home for Christmas - 2019 Remaster",
+        "weeks": 47,
+        "peak": "10",
+        "streams": 251938
+      },
+      {
+        "pos": 26,
+        "change": "-5",
+        "artist": "Kingfishr",
+        "title": "The Sun Will Never Settle",
+        "weeks": 30,
+        "peak": "1",
+        "streams": 234923
+      },
+      {
+        "pos": 27,
+        "change": "+1",
+        "artist": "Justin Bieber",
+        "title": "Mistletoe",
+        "weeks": 69,
+        "peak": "22",
+        "streams": 226225
+      },
+      {
+        "pos": 28,
+        "change": "-3",
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "weeks": 9,
+        "peak": "1",
+        "streams": 222467
+      },
+      {
+        "pos": 29,
+        "change": "+3",
+        "artist": "Kelly Clarkson",
+        "title": "Santa, Can’t You Hear Me (w/ Ariana Grande )",
+        "weeks": 24,
+        "peak": "29",
+        "streams": 219266
+      },
+      {
+        "pos": 30,
+        "change": "-4",
+        "artist": "Noah Kahan",
+        "title": "Willing and Able",
+        "weeks": 34,
+        "peak": "5",
+        "streams": 210007
+      },
+      {
+        "pos": 31,
+        "change": "+10",
+        "artist": "Wizzard",
+        "title": "I Wish It Could Be Christmas Everyday",
+        "weeks": 60,
+        "peak": "21",
+        "streams": 205383
+      },
+      {
+        "pos": 32,
+        "change": "-2",
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "weeks": 24,
+        "peak": "6",
+        "streams": 201563
+      },
+      {
+        "pos": 33,
+        "change": "+6",
+        "artist": "Ed Sheeran",
+        "title": "Merry Christmas (w/ Elton John )",
+        "weeks": 32,
+        "peak": "7",
+        "streams": 198056
+      },
+      {
+        "pos": 34,
+        "change": "-3",
+        "artist": "Mykola Dmytrovych Leontovych",
+        "title": "Carol of the Bells (w/ John Williams )",
+        "weeks": 48,
+        "peak": "24",
+        "streams": 195360
+      },
+      {
+        "pos": 35,
+        "change": "+5",
+        "artist": "Eagles",
+        "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
+        "weeks": 27,
+        "peak": "27",
+        "streams": 194298
+      },
+      {
+        "pos": 36,
+        "change": "+20",
+        "artist": "Bruce Springsteen",
+        "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+        "weeks": 58,
+        "peak": "30",
+        "streams": 191047
+      },
+      {
+        "pos": 37,
+        "change": "+15",
+        "artist": "Chuck Berry",
+        "title": "Run Rudolph Run - Single Version",
+        "weeks": 44,
+        "peak": "28",
+        "streams": 183190
+      },
+      {
+        "pos": 38,
+        "change": "-3",
+        "artist": "Olivia Dean",
+        "title": "Man I Need",
+        "weeks": 70,
+        "peak": "1",
+        "streams": 182592
+      },
+      {
+        "pos": 39,
+        "change": "-5",
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "weeks": 27,
+        "peak": "1",
+        "streams": 178590
+      },
+      {
+        "pos": 40,
+        "change": "+8",
+        "artist": "Coldplay",
+        "title": "Christmas Lights",
+        "weeks": 64,
+        "peak": "28",
+        "streams": 178570
+      },
+      {
+        "pos": 41,
+        "change": "-5",
+        "artist": "Justice",
+        "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+        "weeks": 7,
+        "peak": "9",
+        "streams": 177981
+      },
+      {
+        "pos": 42,
+        "change": "=",
+        "artist": "Nat King Cole",
+        "title": "Deck The Hall - Remastered 1999",
+        "weeks": 5,
+        "peak": "42",
+        "streams": 175673
+      },
+      {
+        "pos": 43,
+        "change": "+2",
+        "artist": "Perry Como",
+        "title": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters , Mitchell Ayres & His Orchestra )",
+        "weeks": 49,
+        "peak": "29",
+        "streams": 174947
+      },
+      {
+        "pos": 44,
+        "change": "-7",
+        "artist": "Olivia Rodrigo",
+        "title": "the cure",
+        "weeks": 30,
+        "peak": "2",
+        "streams": 169061
+      },
+      {
+        "pos": 45,
+        "change": "-12",
+        "artist": "Ella Langley",
+        "title": "Choosin' Texas",
+        "weeks": 49,
+        "peak": "3",
+        "streams": 161167
+      },
+      {
+        "pos": 46,
+        "change": "-8",
+        "artist": "Kingfishr",
+        "title": "Killeagh",
+        "weeks": 102,
+        "peak": "1",
+        "streams": 160282
+      },
+      {
+        "pos": 47,
+        "change": "+10",
+        "artist": "Olivia Rodrigo",
+        "title": "take me home (4 christmas)",
+        "weeks": 6,
+        "peak": "32",
+        "streams": 154044
+      },
+      {
+        "pos": 48,
+        "change": "+7",
+        "artist": "Bleachers",
+        "title": "Merry Christmas, Please Don't Call",
+        "weeks": 13,
+        "peak": "48",
+        "streams": 152436
+      },
+      {
+        "pos": 49,
+        "change": "+1",
+        "artist": "Laufey",
+        "title": "Winter Wonderland",
+        "weeks": 9,
+        "peak": "32",
+        "streams": 150672
+      },
+      {
+        "pos": 50,
+        "change": "-3",
+        "artist": "Fontaines D.C.",
+        "title": "Japan",
+        "weeks": 9,
+        "peak": "5",
+        "streams": 148895
+      }
+    ]
+  },
+  "analysis": {
+    "week_summary": "'Rockin' Around the Christmas Tree' by Brenda Lee leads Instagram Reels this week (Heat 70). The best opportunity right now is 'Run Rudolph Run': high heat and not yet crowded.",
+    "key_takeaways": [
+      "Reels × Ireland crossover: 'Rockin' Around the Christmas Tree' (#5 in Ireland), 'It's the Most Wonderful Time of the Year' (#13 in Ireland), 'Christmas (Baby Please Come Home)' (#18 in Ireland). These are the strongest local signals.",
+      "9 of 14 tracked sounds are rising: move early on 'Run Rudolph Run', 'Underneath the Tree', 'Summer Love'.",
+      "'Rockin' Around the Christmas Tree' already has 1M+ reels, so you need a strong hook to stand out.",
+      "Most major-label songs may be blocked for Business accounts: reuse the same formats with original audio or a voiceover."
+    ],
+    "ireland_signal": "Also charting in Ireland: Rockin' Around the Christmas Tree (#5), It's the Most Wonderful Time of the Year (#13), Christmas (Baby Please Come Home) (#18).",
+    "audio_picks": [
+      {
+        "title": "Run Rudolph Run",
+        "artist": "Chuck Berry",
+        "why_now": "Heat 69, rising",
+        "best_for": "running and fitness clubs, sporting goods stores, toy stores, pet businesses, family attractions",
+        "business_account_tip": "If it's unavailable on a Business account, copy the format ('Fast Festive / Elf on the Shelf') with a library track or voiceover."
+      },
+      {
+        "title": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love",
+        "why_now": "Heat 68, peaking, #18 in Ireland",
+        "best_for": "photographers, pet businesses, florists, event planners, gift shops",
+        "business_account_tip": "If it's unavailable on a Business account, copy the format ('Holiday Photo Ideas') with a library track or voiceover."
+      },
+      {
+        "title": "Underneath the Tree",
+        "artist": "Kelly Clarkson",
+        "why_now": "Heat 63, rising, #6 in Ireland",
+        "best_for": "Please Stop Asking Santa",
+        "business_account_tip": "If it's unavailable on a Business account, copy the format ('Please Stop Asking Santa') with a library track or voiceover."
+      },
+      {
+        "title": "It's the Most Wonderful Time of the Year",
+        "artist": "Andy Williams",
+        "why_now": "Heat 69, peaking, #13 in Ireland",
+        "best_for": "Holiday Recipe / Festive Nails",
+        "business_account_tip": "If it's unavailable on a Business account, copy the format ('Holiday Recipe / Festive Nails') with a library track or voiceover."
+      },
+      {
+        "title": "Rockin' Around the Christmas Tree",
+        "artist": "Brenda Lee",
+        "why_now": "Heat 70, peaking, #5 in Ireland",
+        "best_for": "Christmas Tree / Party Season",
+        "business_account_tip": "If it's unavailable on a Business account, copy the format ('Christmas Tree / Party Season') with a library track or voiceover."
+      }
+    ],
+    "categories": {
+      "Education": {
+        "headline": "'Fast Festive / Elf on the Shelf' is the format to borrow this week, led by 'Run Rudolph Run'.",
+        "content_idea": "Adapt the 'Fast Festive / Elf on the Shelf' format to education: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Run Rudolph Run — Chuck Berry",
+        "video_formats": [
+          "Reel: talking-head tip with on-screen text over an instrumental (15–20s)",
+          "Carousel: '5 things to learn this month' with a save CTA on the last slide",
+          "Story: poll — 'What do you want to learn next?'"
+        ],
+        "hashtags": [
+          "#education",
+          "#lifelonglearning",
+          "#upskilling",
+          "#studyabroad",
+          "#mbalife",
+          "#bootcamp",
+          "#studyinireland"
+        ],
+        "new_hashtags": [],
+        "sample_copies": [
+          "This week's trend, our way ✨ Places are limited. Enrol via the link in bio 🎓",
+          "Save this for later 👇 3 quick tips on education you can use today."
+        ]
+      },
+      "Business & Marketing": {
+        "headline": "'Some People Call Me…' is the format to borrow this week, led by 'Summer Love'.",
+        "content_idea": "Adapt the 'Some People Call Me…' format to business & marketing: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Summer Love — Justin Timberlake",
+        "video_formats": [
+          "Reel: before/after results montage",
+          "Carousel: step-by-step checklist in 6 slides"
+        ],
+        "hashtags": [
+          "#business",
+          "#businesstips",
+          "#startup",
+          "#personalbranding",
+          "#startupireland",
+          "#smallbusinessireland",
+          "#irishbusiness"
+        ],
+        "new_hashtags": [],
+        "sample_copies": [
+          "This week's trend, our way ✨ Want the same plan? DM us 'PLAN'.",
+          "Save this for later 👇 3 quick tips on business & marketing you can use today."
+        ]
+      },
+      "Tech & AI": {
+        "headline": "'Fast Festive / Elf on the Shelf' is the format to borrow this week, led by 'Run Rudolph Run'.",
+        "content_idea": "Adapt the 'Fast Festive / Elf on the Shelf' format to tech & ai: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Run Rudolph Run — Chuck Berry",
+        "video_formats": [
+          "Reel: 'before vs after' screen recording reveal",
+          "Carousel: 5 tools with one-line use cases"
+        ],
+        "hashtags": [
+          "#technology",
+          "#nocode",
+          "#python",
+          "#productivity",
+          "#irishtech",
+          "#aimarketing",
+          "#generativeai"
+        ],
+        "new_hashtags": [],
+        "sample_copies": [
+          "This week's trend, our way ✨ Comment 'AI' and we'll send you the workflow.",
+          "Save this for later 👇 3 quick tips on tech & ai you can use today."
+        ]
+      },
+      "Local Business": {
+        "headline": "'Holiday Photo Ideas' is the format to borrow this week, led by 'Christmas (Baby Please Come Home)'.",
+        "content_idea": "Adapt the 'Holiday Photo Ideas' format to local business: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Christmas (Baby Please Come Home) — Darlene Love",
+        "video_formats": [
+          "Reel: product/window reveal in 5 quick cuts",
+          "Story: countdown sticker to your next offer"
+        ],
+        "hashtags": [
+          "#shoplocal",
+          "#buyirish",
+          "#irishowned",
+          "#shoplocalireland",
+          "#supportlocallimerick",
+          "#limerickmade",
+          "#claremade"
+        ],
+        "new_hashtags": [
+          "#limerickchristmas"
+        ],
+        "sample_copies": [
+          "This week's trend, our way ✨ Pop in this week or comment GIFT for the full list 🎁",
+          "Save this for later 👇 3 quick tips on local business you can use today."
+        ]
+      },
+      "Food & Drink": {
+        "headline": "'Last-Minute Decorating' is the format to borrow this week, led by 'Holly Jolly Christmas'.",
+        "content_idea": "Adapt the 'Last-Minute Decorating' format to food & drink: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Holly Jolly Christmas — Michael Bublé",
+        "video_formats": [
+          "Reel: menu items, one per beat",
+          "Carousel: 'Where to eat in Limerick this month'"
+        ],
+        "hashtags": [
+          "#food",
+          "#cafe",
+          "#eatlocal",
+          "#irishfood",
+          "#clarefood",
+          "#limerickcoffee",
+          "#limerickfood"
+        ],
+        "new_hashtags": [
+          "#limerickchristmas"
+        ],
+        "sample_copies": [
+          "This week's trend, our way ✨ Book your table. Link in bio.",
+          "Save this for later 👇 3 quick tips on food & drink you can use today."
+        ]
+      },
+      "Fitness & Wellness": {
+        "headline": "'Fast Festive / Elf on the Shelf' is the format to borrow this week, led by 'Run Rudolph Run'.",
+        "content_idea": "Adapt the 'Fast Festive / Elf on the Shelf' format to fitness & wellness: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Run Rudolph Run — Chuck Berry",
+        "video_formats": [
+          "Reel: Day 1 vs Day 100 member story",
+          "Reel: short workout with a timer on screen"
+        ],
+        "hashtags": [
+          "#fitness",
+          "#runningcommunity",
+          "#yoga",
+          "#fitnessmotivation",
+          "#limerickgym",
+          "#limerickfitness",
+          "#limerickrunners"
+        ],
+        "new_hashtags": [],
+        "sample_copies": [
+          "This week's trend, our way ✨ Free trial week. Link in bio 💪",
+          "Save this for later 👇 3 quick tips on fitness & wellness you can use today."
+        ]
+      },
+      "Beauty": {
+        "headline": "'Luxury Wish List / Holiday Glam' is the format to borrow this week, led by 'Santa Baby'.",
+        "content_idea": "Adapt the 'Luxury Wish List / Holiday Glam' format to beauty: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Santa Baby — Gwen Stefani",
+        "video_formats": [
+          "Reel: menu of looks, one design per beat",
+          "Reel: get-ready-with-me"
+        ],
+        "hashtags": [
+          "#beauty",
+          "#beautysalon",
+          "#skincareroutine",
+          "#nailart",
+          "#limericknails",
+          "#limerickmua",
+          "#irishbeauty"
+        ],
+        "new_hashtags": [
+          "#limerickchristmas"
+        ],
+        "sample_copies": [
+          "This week's trend, our way ✨ Limited slots, so book now via the link in bio 💅",
+          "Save this for later 👇 3 quick tips on beauty you can use today."
+        ]
+      },
+      "Travel & Tourism": {
+        "headline": "'Holiday Errands / Travel Prep' is the format to borrow this week, led by 'Driving Home for Christmas'.",
+        "content_idea": "Adapt the 'Holiday Errands / Travel Prep' format to travel & tourism: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Driving Home for Christmas — Chris Rea",
+        "video_formats": [
+          "Reel: slow cinematic landscape reveal",
+          "Carousel: weekend itinerary from Limerick"
+        ],
+        "hashtags": [
+          "#travel",
+          "#loveireland",
+          "#irishlandscape",
+          "#discoverireland",
+          "#killaloe",
+          "#cliffsofmoher",
+          "#visitclare"
+        ],
+        "new_hashtags": [],
+        "sample_copies": [
+          "This week's trend, our way ✨ Save this for your next weekend escape.",
+          "Save this for later 👇 3 quick tips on travel & tourism you can use today."
+        ]
+      },
+      "Fashion": {
+        "headline": "'Some People Call Me…' is the format to borrow this week, led by 'Summer Love'.",
+        "content_idea": "Adapt the 'Some People Call Me…' format to fashion: one clear message, a hook in the first second and a clear call to action at the end.",
+        "suggested_audio": "Summer Love — Justin Timberlake",
+        "video_formats": [
+          "Reel: 3 outfits on the beat",
+          "Carousel: one piece styled three ways"
+        ],
+        "hashtags": [
+          "#fashion",
+          "#vintagefashion",
+          "#preloved",
+          "#outfitinspo",
+          "#irishdesigner",
+          "#limerickfashion",
+          "#limerickstyle"
+        ],
+        "new_hashtags": [
+          "#limerickchristmas"
+        ],
+        "sample_copies": [
+          "This week's trend, our way ✨ Which look: 1, 2 or 3? All available in-store.",
+          "Save this for later 👇 3 quick tips on fashion you can use today."
+        ]
+      }
+    },
+    "limerick_local": {
+      "headline": "Seasonal and local content wins this week: Christmas Day is in 4 days.",
+      "ideas": [
+        "A 'best of Limerick' Reel: 5 local spots in 15 seconds, made as a Collab post with a neighbouring business.",
+        "Behind-the-scenes with a real local face: your team, a customer or a student.",
+        "Ask customers to tag #lovelimerick and your handle for a monthly giveaway."
+      ],
+      "hashtags": [
+        "#limerick",
+        "#limerickcity",
+        "#lovelimerick",
+        "#limerickireland",
+        "#ennis",
+        "#countyclare",
+        "#limerickchristmas"
+      ],
+      "sample_copies": [
+        "Limerick, this one's for you 💙 Tag someone you'd bring!",
+        "5 spots in Limerick you need to visit this month ✨ Save + share with your crew."
+      ]
+    },
+    "opportunities": [
+      "Christmas Day (2026-12-25): plan content now.",
+      "St Stephen's Day (2026-12-26): plan content now.",
+      "New Year's Eve (2026-12-31): plan content now.",
+      "Early movers: Run Rudolph Run, Underneath the Tree, Summer Love."
+    ],
+    "watch_out": [
+      "Saturated sounds: Rockin' Around the Christmas Tree.",
+      "Check audio availability on Business accounts before filming."
+    ],
+    "_meta": {
+      "model": "Rule-based engine (no AI key)",
+      "generated_at": "2026-12-21T15:52:03+00:00",
+      "kind": "rules"
+    }
+  }
+}
